@@ -1,28 +1,5 @@
 [
  {
-  "id": "j-de7353129d7c",
-  "title": "Advanced Teaching Assistant",
-  "org": "Liberty Academy",
-  "location": "Hull",
-  "postcode": "HU9 5YB",
-  "pay": "",
-  "hours": "Up to 20 hrs",
-  "posted": "2026-12-15",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/advanced-teaching-assistant-4f80a7e2-b5f9-4189-a637-fdff5b53a7a4",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "Hull & East Riding",
-  "flags": [],
-  "reach": [
-   "Hull"
-  ],
-  "score": 14,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We are looking to appoint an Advanced Teaching Assistant for 18.75 hours per week, on a Term Time only basis to join our team at Liberty Academy, fixed term until 31 August 2027. This role will work under the direction of the class teacher and other appropriate staff, in assisting with and contribut…"
- },
- {
   "id": "j-118992ae6764",
   "title": "Teaching Assistant Level 3 - ELSA",
   "org": "Bricknell Primary School",
@@ -74,6 +51,32 @@
   "applyHost": "mynewterm.com"
  },
  {
+  "id": "j-de7353129d7c",
+  "title": "Advanced Teaching Assistant",
+  "org": "Liberty Academy",
+  "location": "Hull",
+  "postcode": "HU9 5YB",
+  "pay": "",
+  "hours": "Up to 20 hrs",
+  "posted": "2026-12-15",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/advanced-teaching-assistant-4f80a7e2-b5f9-4189-a637-fdff5b53a7a4",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "Hull & East Riding",
+  "flags": [],
+  "reach": [
+   "Hull"
+  ],
+  "score": 13,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "We are looking to appoint an Advanced Teaching Assistant for 18.75 hours per week, on a Term Time only basis to join our team at Liberty Academy, fixed term until 31 August 2027. This role will work under the direction of the class teacher and other appropriate staff, in assisting with and contribut…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-f219493caab9",
   "title": "Learning Support Assistant (Part Time, Reduced Year)",
   "org": "Luminate Education Group",
@@ -95,8 +98,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "About the Role . Leeds City College requires experienced SEND professionals to support students with Educational Health Care Plans, based at our Preparation for Adulthood provision at Beeston (SEND). This will include physically supporting students within the classroom, helping with personal care, a…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (careers.luminate.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "careers.luminate.ac.uk"
  },
  {
   "id": "j-1806c24e5ca3",
@@ -268,8 +272,11 @@
   ],
   "score": 13,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Bruntcliffe Academy is seeking to recruit an inspirational and highly motivated Cover Supervisor to join our team. This is a key role within the academy, providing high-quality classroom supervision during short-term teacher absences and helping to ensure that students continue to learn in a positiv…"
+  "seen": "2026-12-19",
+  "note": "Bruntcliffe Academy is seeking to recruit an inspirational and highly motivated Cover Supervisor to join our team. This is a key role within the academy, providing high-quality classroom supervision during short-term teacher absences and helping to ensure that students continue to learn in a positiv…",
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-9e14502ed681",
@@ -442,8 +449,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "If you have a passion for inspiring the next generation and want to work with a talented, committed, and supportive team, then this might be the job for you! . We enjoy working at our schools; we are inclusive, and our family-feel resonates throughout every classroom. Our approach to teaching is cen…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (pathfinder.academy)",
+  "applyKind": "site",
+  "applyHost": "pathfinder.academy"
  },
  {
   "id": "j-b723ed31c325",
@@ -465,8 +473,11 @@
   ],
   "score": 12,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "John Smeaton Academy is seeking to recruit an inspirational and highly motivated Cover Supervisor to join our team. This is a key role within the academy, providing high-quality classroom supervision during short-term teacher absences and helping to ensure that students continue to learn in a positi…"
+  "seen": "2026-12-19",
+  "note": "John Smeaton Academy is seeking to recruit an inspirational and highly motivated Cover Supervisor to join our team. This is a key role within the academy, providing high-quality classroom supervision during short-term teacher absences and helping to ensure that students continue to learn in a positi…",
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-15071923d8e5",
@@ -568,8 +579,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Richmond Hill Academy is seeking to recruit committed and inspirational colleagues to the. role of Level 1 Teaching Assistant, to join our dedicated team. This is a highly rewarding role, and you will play a vital part in supporting high‑quality learning and ensuring that all pupils have access to a…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-1f1f70219532",
@@ -616,8 +628,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Little London Academy is seeking to recruit an enthusiastic, compassionate and dedicated colleague to the role of Level 1 Teaching Assistant within Little London Bridge, our specialist Resource Provision for pupils with Autism and/or Complex Communication Needs. This is an exciting opportunity to jo…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-861b6989c140",
@@ -794,8 +807,10 @@
   ],
   "score": 12,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "About You. You will be someone who:. Holds a Level 2 or 3 Teaching Assistant qualification (essential) . Has a genuine passion and love for working with the youngest children . Embraces our core values of kindness, courage, and curiosity in all interactions . Is committed to inclusive practice and s…"
+  "seen": "2026-12-19",
+  "note": "About You. You will be someone who:. Holds a Level 2 or 3 Teaching Assistant qualification (essential) . Has a genuine passion and love for working with the youngest children . Embraces our core values of kindness, courage, and curiosity in all interactions . Is committed to inclusive practice and s…",
+  "apply": "Quick form on Teaching Vacancies",
+  "applyKind": "direct"
  },
  {
   "id": "j-56a2d7cbcabe",
@@ -817,8 +832,37 @@
   ],
   "score": 12,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Bruntcliffe Academy is seeking to appoint an inspirational and highly motivated colleague to the role of Inclusion and Safeguarding Officer. This is a key position within the Academy, playing a vital role in ensuring that all students are supported, safe, and able to thrive both academically and per…"
+  "seen": "2026-12-19",
+  "note": "Bruntcliffe Academy is seeking to appoint an inspirational and highly motivated colleague to the role of Inclusion and Safeguarding Officer. This is a key position within the Academy, playing a vital role in ensuring that all students are supported, safe, and able to thrive both academically and per…",
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
+ },
+ {
+  "id": "j-0467bf2b6eea",
+  "title": "Level 1 Teaching Assistant",
+  "org": "Calverley Parkside Primary School",
+  "location": "Pudsey",
+  "postcode": "LS28 5PQ",
+  "pay": "",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-11",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/level-1-teaching-assistant-calverley-parkside-primary-school-pudsey-west-yorkshire",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "Leeds",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 12,
+  "found": "2026-12-19",
+  "seen": "2026-12-19",
+  "note": "Calverley Parkside Primary school is a forward-thinking school, where children are at the center of everything we do. We have high expectations of pupils and our aim is to support our children to achieve their best academically, as well become well-rounded, positive and socially adept individuals by…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-b36a24f76ae7",
@@ -917,8 +961,11 @@
   ],
   "score": 12,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Job Overview . Cleeve Primary School is looking to appoint a hardworking, motivated and reliable individual to join their lunchtime supervisory team. Contract and Salary Details . Grade: 1, Scp 3, £3211 per annum (actual salary) . Hours: 5 hours per week, term time only . Job Requirements . The succ…"
+  "seen": "2026-12-19",
+  "note": "Job Overview . Cleeve Primary School is looking to appoint a hardworking, motivated and reliable individual to join their lunchtime supervisory team. Contract and Salary Details . Grade: 1, Scp 3, £3211 per annum (actual salary) . Hours: 5 hours per week, term time only . Job Requirements . The succ…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-bca72027543c",
@@ -994,8 +1041,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The successful candidate will demonstrate the following:. Key Responsibilities. Intimate & Personal Care: Provide discreet, respectful intimate care, in accordance with the pupil's Intimate Care Plan and the school's Intimate Care Policy. Feeding Support: Willingness to undertake training to support…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.guiseleyprimary.org)",
+  "applyKind": "site",
+  "applyHost": "www.guiseleyprimary.org"
  },
  {
   "id": "j-48b2d56a7a20",
@@ -1077,27 +1125,30 @@
   "applyKind": "check"
  },
  {
-  "id": "j-674dcff7f3f2",
-  "title": "High Needs Transition Coordinator",
-  "org": "Luminate Education Group",
-  "location": "Leeds",
-  "postcode": "LS3 1AA",
-  "pay": "",
+  "id": "j-374441fa0fb7",
+  "title": "Achievement Support Assistant (SEND)",
+  "org": "Woodland Primary School",
+  "location": "Kingston-upon-Hull",
+  "postcode": "HU9 5SN",
+  "pay": "£26,428-£27,274 FTE",
   "hours": "Full-time",
-  "posted": "2026-12-15",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/high-needs-transition-coordinator",
+  "posted": "2026-12-18",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-send",
   "source": "Teaching Vacancies",
   "role": "SEND & SEMH",
-  "area": "Leeds",
+  "area": "Hull & East Riding",
   "flags": [],
   "reach": [
-   "Leeds"
+   "Hull"
   ],
   "score": 11,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "About the Role . Luminate Education Group are seeking a SEND Transition Coordinator to join our SEND Department. Working across all campuses, this role requires someone with excellent organisation skills and strong abilities to be able to form and utilise networks beyond immediate terms, coupled wit…"
+  "seen": "2026-12-19",
+  "note": "ACHIEVEMENT SUPPORT ASSISTANT SEND . WOODLAND PRIMARY SCHOOL . Grade & Scale point: 4, SCP 5-7. Salary: £26,428-£27,274 FTE, £17,975-£18,550 Actual, £13.70-£14.14/hr . Hours of work: 30 hrs/wk, Monday – Friday . Contract: Permanen t , Term time only (190 days) . Start date: 11 January 2027 . Woodlan…",
+  "apply": "Through Eteach",
+  "applyKind": "portal",
+  "applyHost": "www.eteach.com"
  },
  {
   "id": "j-bdbb9b6ef0d6",
@@ -1202,6 +1253,32 @@
   "applyKind": "direct"
  },
  {
+  "id": "j-3e0935b6f4a3",
+  "title": "Teaching Assistant Level 2",
+  "org": "Lakeside Primary Academy",
+  "location": "York",
+  "postcode": "YO30 4YL",
+  "pay": "£26,427 - £27,274",
+  "hours": "Up to 20 hrs",
+  "posted": "2026-11-11",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-level-2-8c116a94-7f80-403e-b685-37ca48b07dbb",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "York & North Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 11,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Teaching Assistant: Level 2 . Location: Lakeside Primary . Hours: 16.25 hours per week, Monday - Friday 12:00pm - 3:15pm . Salary: £26,427 - £27,274 . Actual Salary: £10,044 - £10,365 . Contract: Fixed term until 23-07-2027 . This is to work 1:1 with a child with additional needs in KS1 . Thinking o…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-288ddb0403e5",
   "title": "Teaching Assistant Level 2",
   "org": "Lakeside Primary Academy",
@@ -1226,29 +1303,6 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
- },
- {
-  "id": "j-3e0935b6f4a3",
-  "title": "Teaching Assistant Level 2",
-  "org": "Lakeside Primary Academy",
-  "location": "York",
-  "postcode": "YO30 4YL",
-  "pay": "£26,427 - £27,274",
-  "hours": "Up to 20 hrs",
-  "posted": "2026-11-11",
-  "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-level-2-8c116a94-7f80-403e-b685-37ca48b07dbb",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "York & North Yorkshire",
-  "flags": [],
-  "reach": [
-   "Leeds"
-  ],
-  "score": 11,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Teaching Assistant: Level 2 . Location: Lakeside Primary . Hours: 16.25 hours per week, Monday - Friday 12:00pm - 3:15pm . Salary: £26,427 - £27,274 . Actual Salary: £10,044 - £10,365 . Contract: Fixed term until 23-07-2027 . This is to work 1:1 with a child with additional needs in KS1 . Thinking o…"
  },
  {
   "id": "j-dbb1335ef65f",
@@ -1318,8 +1372,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "s a EYFS Teaching Assistant, you will work closely with the class teacher and the rest of the SEND team to provide a warm, safe, happy environment for children to play and learn. We have a thriving, over-subscribed EYFS unit, spread across three rooms and a lovely outdoor area. We are looking for a …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (pathfinder.academy)",
+  "applyKind": "site",
+  "applyHost": "pathfinder.academy"
  },
  {
   "id": "j-eee7a1bcde12",
@@ -1413,8 +1468,11 @@
   ],
   "score": 11,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Teaching Assistant: Level 2 in KS2 . Location: Marfleet Primary . Hours: 30 hours per week, Monday to Friday 8:30am - 3:00pm, to be worked during the school term time . Salary: £26,427 - £27,274 . Actual Salary: £18,542 - £19,137 . Contract: Fixed term until 23-07-2027 . Thinking of becoming a Teach…"
+  "seen": "2026-12-19",
+  "note": "Teaching Assistant: Level 2 in KS2 . Location: Marfleet Primary . Hours: 30 hours per week, Monday to Friday 8:30am - 3:00pm, to be worked during the school term time . Salary: £26,427 - £27,274 . Actual Salary: £18,542 - £19,137 . Contract: Fixed term until 23-07-2027 . Thinking of becoming a Teach…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-e00b5df63da3",
@@ -1683,8 +1741,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The Ruth Gorse Academy is seeking to recruit an inspirational colleague to the role of Student Services Officer. This role is integral to the work of the academy, ensuring the effective day-to-day operation of Student Services and providing high-quality support for students and staff. The successful…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-a4364baecaf3",
@@ -1710,8 +1769,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Post Reference: 2818. Academy: Leeds East Academy. Job Title: Exam Invigilator. Grade: B3 (£13.69 per hour). Hours: Casual. Leeds East Academy is a thriving 11-16 school committed to transforming the lives of young people through education. Rooted in values of resilience, integrity, trust, and ambit…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-ff5b256da70a",
@@ -1735,8 +1795,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Post Reference: 2777. Academy: Leeds City Academy. Job Title: Exam Invigilator. Grade B3 £13.69 per hour. Hours: Casual, term time only. This is an extremely exciting time to be joining Leeds City Academy, one of the most rapidly improving schools within the Leeds area and county of West Yorkshire. …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (candidates.every.education)",
+  "applyKind": "site",
+  "applyHost": "candidates.every.education"
  },
  {
   "id": "j-294c77830f92",
@@ -1783,8 +1844,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The Morley Academy is seeking to appoint a reliable and professional Casual Exam Invigilator to support the smooth running of examinations throughout the academic year. This is a vital role in helping to create a calm, organised and secure environment, ensuring candidates have the best possible oppo…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-8ba5e307d425",
@@ -1808,8 +1870,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The Stephen Longfellow Academy is seeking to recruit a reliable, organised and professional Exams Invigilator to support the effective delivery of examinations throughout the academic year. This is an important role within the academy, ensuring examinations are conducted in accordance with examinati…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-3a4761d2042e",
@@ -1833,8 +1896,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "John Smeaton Academy is seeking to appoint an enthusiastic, dedicated and passionate colleague to the role of Literacy Tutor. This is an exciting opportunity to play a vital role in supporting students to develop the essential literacy skills they need to succeed both academically and beyond the cla…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-b5bcc1eb85af",
@@ -1917,19 +1981,19 @@
   "applyHost": "mynewterm.com"
  },
  {
-  "id": "j-5574ecefd8bf",
-  "title": "Higher Level Teaching Assistant",
-  "org": "York High School",
-  "location": "York",
-  "postcode": "YO24 3WZ",
+  "id": "j-674dcff7f3f2",
+  "title": "High Needs Transition Coordinator",
+  "org": "Luminate Education Group",
+  "location": "Leeds",
+  "postcode": "LS3 1AA",
   "pay": "",
-  "hours": "Part-time / flexible",
-  "posted": "2026-12-07",
+  "hours": "Full-time",
+  "posted": "2026-12-15",
   "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-4c8c4975-3126-44bf-8859-853a391fb985",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/high-needs-transition-coordinator",
   "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "York & North Yorkshire",
+  "role": "SEND & SEMH",
+  "area": "Leeds",
   "flags": [],
   "reach": [
    "Leeds"
@@ -1937,9 +2001,10 @@
   "score": 10,
   "found": "2026-12-18",
   "seen": "2026-12-19",
-  "note": "Inspire Academy are looking to appoint a Higher Level Teaching Assistant to join our passionate and hardworking team, as we seek to enhance our curriculum offer to support pupils who need an alternative pathway. By working closely with colleagues, you will support pupils’ academic and SEMH needs by …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "note": "About the Role . Luminate Education Group are seeking a SEND Transition Coordinator to join our SEND Department. Working across all campuses, this role requires someone with excellent organisation skills and strong abilities to be able to form and utilise networks beyond immediate terms, coupled wit…",
+  "apply": "School's own website (careers.luminate.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "careers.luminate.ac.uk"
  },
  {
   "id": "j-029a2b93f8b0",
@@ -1966,6 +2031,31 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
+ },
+ {
+  "id": "j-5574ecefd8bf",
+  "title": "Higher Level Teaching Assistant",
+  "org": "York High School",
+  "location": "York",
+  "postcode": "YO24 3WZ",
+  "pay": "",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-07",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-4c8c4975-3126-44bf-8859-853a391fb985",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "York & North Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 10,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Inspire Academy are looking to appoint a Higher Level Teaching Assistant to join our passionate and hardworking team, as we seek to enhance our curriculum offer to support pupils who need an alternative pathway. By working closely with colleagues, you will support pupils’ academic and SEMH needs by …",
+  "apply": "Check the advert",
+  "applyKind": "check"
  },
  {
   "id": "j-ab535650e0fa",
@@ -2041,8 +2131,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "About the Role . We are looking for a dedicated and compassionate Student Welfare Officer to join our team at Leeds City College in the Adult & Community department. In this role, you will provide essential advice, guidance and practical support to students experiencing financial hardship, housing d…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (careers.luminate.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "careers.luminate.ac.uk"
  },
  {
   "id": "j-01e4c0a6da32",
@@ -2094,8 +2185,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Inspire Academy are looking to appoint a Level 3 Teaching Assistant to join our passionate and hardworking team, as we seek to enhance our curriculum offer to support pupils who need an alternative pathway. By working closely with colleagues, you will support pupils’ academic and SEMH needs by deliv…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (excellearningtrust.org.uk)",
+  "applyKind": "site",
+  "applyHost": "excellearningtrust.org.uk"
  },
  {
   "id": "j-8924402100c7",
@@ -2119,8 +2211,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are looking to recruit a General Teaching Assistant to work with students with additional needs and deliver specific interventions with groups and individuals. This post would be a good opportunity for candidates who are considering the teaching profession. You will join an enthusiastic team to p…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.josephrowntree.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.josephrowntree.co.uk"
  },
  {
   "id": "j-57ce20b0abc5",
@@ -2142,6 +2235,32 @@
   "found": "2026-12-18",
   "seen": "2026-12-18",
   "note": "Boston Spa Academy is seeking to recruit an enthusiastic, dedicated and inspirational colleague to the role of Attendance and Welfare Officer. This is a vital role within our academy, supporting students to achieve their full potential by promoting excellent attendance and removing barriers to educa…"
+ },
+ {
+  "id": "j-03e5047b064a",
+  "title": "Cover Supervisor",
+  "org": "Benton Park School",
+  "location": "Leeds",
+  "postcode": "LS19 6LX",
+  "pay": "£28.5",
+  "hours": "Full-time",
+  "posted": "2026-12-09",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-b47f10df-7248-4b42-8d32-2104009f2630",
+  "source": "Teaching Vacancies",
+  "role": "Cover supervisor",
+  "area": "Leeds",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 10,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Benton Park School is a thriving, inclusive comprehensive school located in Rawdon, on the outskirts of Leeds. With over 1,500 students—including a vibrant Sixth Form of over 200—we are proud to serve a diverse and supportive local community. Our recent move into a £28.5 million state-of-the-art bui…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-d17ee6666244",
@@ -2168,29 +2287,6 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
- },
- {
-  "id": "j-03e5047b064a",
-  "title": "Cover Supervisor",
-  "org": "Benton Park School",
-  "location": "Leeds",
-  "postcode": "LS19 6LX",
-  "pay": "£28.5",
-  "hours": "Full-time",
-  "posted": "2026-12-09",
-  "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-b47f10df-7248-4b42-8d32-2104009f2630",
-  "source": "Teaching Vacancies",
-  "role": "Cover supervisor",
-  "area": "Leeds",
-  "flags": [],
-  "reach": [
-   "Leeds"
-  ],
-  "score": 10,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Benton Park School is a thriving, inclusive comprehensive school located in Rawdon, on the outskirts of Leeds. With over 1,500 students—including a vibrant Sixth Form of over 200—we are proud to serve a diverse and supportive local community. Our recent move into a £28.5 million state-of-the-art bui…"
  },
  {
   "id": "j-b4d088ce44a2",
@@ -2314,8 +2410,11 @@
   "reach": [],
   "score": 10,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "INCLUSIVE LEARNING SUPPORT ASSISTANT (ILSA) . Various patterns and positions of work available . Salary Scale Point 5 (range 5-6) . Term time only with additional plus days . Join a leading school which prides itself on the high quality of education, enrichment and care provided to all and is commit…"
+  "seen": "2026-12-19",
+  "note": "INCLUSIVE LEARNING SUPPORT ASSISTANT (ILSA) . Various patterns and positions of work available . Salary Scale Point 5 (range 5-6) . Term time only with additional plus days . Join a leading school which prides itself on the high quality of education, enrichment and care provided to all and is commit…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-373f288b28ea",
@@ -2387,8 +2486,10 @@
   "reach": [],
   "score": 10,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Here at Pool, our vision of ‘Believe and Achieve’ is at the heart of everything we do. We are looking to appoint a fixed term SEN/D Teaching Assistant to join our happy, skilled and committed team. Equal opportunities to education and care are central to the ethos of the school, where all children a…"
+  "seen": "2026-12-19",
+  "note": "Here at Pool, our vision of ‘Believe and Achieve’ is at the heart of everything we do. We are looking to appoint a fixed term SEN/D Teaching Assistant to join our happy, skilled and committed team. Equal opportunities to education and care are central to the ethos of the school, where all children a…",
+  "apply": "Quick form on Teaching Vacancies",
+  "applyKind": "direct"
  },
  {
   "id": "j-2d9ccd54e928",
@@ -2487,8 +2588,11 @@
   "reach": [],
   "score": 10,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "An experienced teaching assistant in a primary school setting. A person who can enhance and develop the interaction, communication and educational needs of the pupils. An integral part of the Key Stage team and report to the class teacher about pupil, progress, achievements and problems. A person wh…"
+  "seen": "2026-12-19",
+  "note": "An experienced teaching assistant in a primary school setting. A person who can enhance and develop the interaction, communication and educational needs of the pupils. An integral part of the Key Stage team and report to the class teacher about pupil, progress, achievements and problems. A person wh…",
+  "apply": "School's own website (www.collinghamschool.com)",
+  "applyKind": "site",
+  "applyHost": "www.collinghamschool.com"
  },
  {
   "id": "j-20befca04938",
@@ -2674,29 +2778,6 @@
   "applyHost": "mynewterm.com"
  },
  {
-  "id": "j-5f18896341df",
-  "title": "Exams Officer",
-  "org": "Benton Park School",
-  "location": "Leeds",
-  "postcode": "LS19 6LX",
-  "pay": "£28.5",
-  "hours": "Full-time",
-  "posted": "2026-12-15",
-  "deadline": "2027-01-06",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/exams-officer-benton-park-school-leeds-west-yorkshire",
-  "source": "Teaching Vacancies",
-  "role": "Exams & invigilation",
-  "area": "Leeds",
-  "flags": [],
-  "reach": [
-   "Leeds"
-  ],
-  "score": 10,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Benton Park School is a thriving, inclusive comprehensive school located in Rawdon, on the outskirts of Leeds. With over 1,500 students—including a vibrant Sixth Form of over 200—we are proud to serve a diverse and supportive local community. Our recent move into a £28.5 million state-of-the-art bui…"
- },
- {
   "id": "j-809b8f983424",
   "title": "Inclusion Practitioner",
   "org": "Heart of Yorkshire Education Group",
@@ -2718,6 +2799,32 @@
   "found": "2026-12-18",
   "seen": "2026-12-18",
   "note": "If you want to make a difference and are looking for a fulfilling career and role, we are looking for an Inclusion Practitioner with drive and enthusiasm who have direct experience of working with and motivating students. If you would like to work in an educational setting and you are caring, patien…"
+ },
+ {
+  "id": "j-b49fbd1aae7d",
+  "title": "Learning Support Assistant",
+  "org": "West Specialist Inclusive Learning Centre",
+  "location": "Pudsey",
+  "postcode": "LS28 6HL",
+  "pay": "",
+  "hours": "Full-time",
+  "posted": "2026-12-08",
+  "deadline": "2027-01-06",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-fb255501-8876-4ca9-a314-cf4ec44e57f6",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "Leeds",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 10,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Learning Support Assistants . Explore Pathway at Milestone - Early Years and Key Stage 1 . Bring your enthusiasm. Develop your skills. Make a difference. Permanent; 31.5 hours per week; term time only . Pay grade: B1, points 4-6. Do you love helping young children learn through play? Whether you bri…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-963c7714bd4f",
@@ -2793,8 +2900,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "What we need: . A commitment to and a passion for building a brighter future for young people with Special Educational Needs . Someone who will embrace being part of a family of schools, sharing good practice and collaborating with others across a Trust. An enthusiastic and positive approach within …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (recruit.sampeople.co.uk)",
+  "applyKind": "site",
+  "applyHost": "recruit.sampeople.co.uk"
  },
  {
   "id": "j-1fcd1e65a772",
@@ -2999,8 +3107,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "NJC Grade B2 Scale Points 6 - 7 . Actual Salary 18,855.74 - £19,155.64 Per Annum . 30.83 Hours per Week . Monday - Friday . Term-Time Only . Permanent . St Oswald's CofE Primary School are looking to appoint an enthusiastic and motivated Teaching Assistant to support the inclusion of all pupils to a…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.collaborativelearningtrust.com)",
+  "applyKind": "site",
+  "applyHost": "www.collaborativelearningtrust.com"
  },
  {
   "id": "j-bc10a946e3e6",
@@ -3050,8 +3159,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "For further information about the skills and experience required for the role, please follow the link to our recruitment website",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com)",
+  "applyKind": "site",
+  "applyHost": "fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com"
  },
  {
   "id": "j-f77dd385dc41",
@@ -3182,8 +3292,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "For further information about the skills and experience required for the role, please follow the link to our recruitment website",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com)",
+  "applyKind": "site",
+  "applyHost": "fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com"
  },
  {
   "id": "j-58265df40309",
@@ -3359,8 +3470,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are seeking an enthusiastic and dedicated Curriculum Teaching Assistant to provide subject specific support to our most vulnerable students. You must be fully committed to optimising the opportunities that are available to children and young people, secure in the knowledge that you will be joinin…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.trinitymat.org)",
+  "applyKind": "site",
+  "applyHost": "www.trinitymat.org"
  },
  {
   "id": "j-112a1d420460",
@@ -3540,8 +3652,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "At John Smeaton Academy, we believe every young person deserves the opportunity to secure the gift of choice through an excellent education. We are seeking a caring, dedicated and enthusiastic Level 1 Teaching Assistant to join our highly inclusive academy and support students with Special Education…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-bc817fce4a34",
@@ -3723,6 +3836,32 @@
   "note": "Meridian Academy are looking to appoint a Higher Level Teaching Assistant (HLTA) to join our academy in January 2027 on a part time, temporary basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North of England? If …"
  },
  {
+  "id": "j-90bf9325fe94",
+  "title": "Inclusion Practitioner",
+  "org": "Heart of Yorkshire Education Group",
+  "location": "Wakefield",
+  "postcode": "WF1 2DH",
+  "pay": "",
+  "hours": "Part-time / flexible",
+  "posted": "2026-11-12",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/inclusion-practitioner-heart-of-yorkshire-education-group",
+  "source": "Teaching Vacancies",
+  "role": "SEND & SEMH",
+  "area": "West Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 9,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "If you want to make a difference and are looking for a fulfilling career and role, we are looking for an Inclusion Practitioner with drive and enthusiasm who have direct experience of working with and motivating students. If you would like to work in an educational setting and you are caring, patien…",
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
+ },
+ {
   "id": "j-2f43d6792a60",
   "title": "Learning Support Assistant",
   "org": "Dixons Manningham Academy",
@@ -3742,8 +3881,11 @@
   ],
   "score": 9,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Desirable: Early Years qualification or experience working within an EYFS setting. Why choose Dixons Manningham Academy?. We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop…"
+  "seen": "2026-12-19",
+  "note": "Desirable: Early Years qualification or experience working within an EYFS setting. Why choose Dixons Manningham Academy?. We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop…",
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0354li.webitrent.com"
  },
  {
   "id": "j-055063930c77",
@@ -3793,8 +3935,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "If you want to make a difference and are looking for a fulfilling career and role, we are looking for an Inclusion Practitioner with drive and enthusiasm who have direct experience of working with and motivating students. If you would like to work in an educational setting and you are caring, patien…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
  },
  {
   "id": "j-3bebe84f42dd",
@@ -3820,8 +3963,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "About the Role . We are looking for a new Safeguarding Officer (known as Stay Safe Officers) to join us at Leeds City College and work across a number of our excellent campuses. Based within the Student Life team, you will work closely with the curriculum based departments to ensure arrangements are…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (careers.luminate.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "careers.luminate.ac.uk"
  },
  {
   "id": "j-6a5ca4e4c8cb",
@@ -3943,28 +4087,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Who we’re looking for . We’re looking for a dedicated individual to provide tailored support to our pupils. You will be committed to making a positive difference to young people’s lives and in supporting and developing their learning. Your intervention will help enable an outstanding learning enviro…",
-  "apply": "Check the advert",
-  "applyKind": "check"
- },
- {
-  "id": "j-374441fa0fb7",
-  "title": "Achievement Support Assistant (SEND)",
-  "org": "Woodland Primary School",
-  "location": "Kingston-upon-Hull",
-  "postcode": "HU9 5SN",
-  "pay": "£26,428-£27,274 FTE",
-  "hours": "Full-time",
-  "posted": "2026-12-18",
-  "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-send",
-  "source": "Teaching Vacancies",
-  "role": "SEND & SEMH",
-  "area": "Hull & East Riding",
-  "flags": [],
-  "score": 9,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "ACHIEVEMENT SUPPORT ASSISTANT SEND . WOODLAND PRIMARY SCHOOL . Grade & Scale point: 4, SCP 5-7. Salary: £26,428-£27,274 FTE, £17,975-£18,550 Actual, £13.70-£14.14/hr . Hours of work: 30 hrs/wk, Monday – Friday . Contract: Permanen t , Term time only (190 days) . Start date: 11 January 2027 . Woodlan…"
+  "apply": "Through Jobtrain",
+  "applyKind": "portal",
+  "applyHost": "www.jobtrain.co.uk"
  },
  {
   "id": "j-b22b075af924",
@@ -4038,8 +4163,11 @@
   ],
   "score": 9,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "PRIME OBJECTIVES OF THE POST: . To complement, appreciate and support the role of teachers and other professionals by undertaking work/care/support programmes which enables access to learning in the community as part of a teacher planned approach. To support the class teacher in the management of pu…"
+  "seen": "2026-12-19",
+  "note": "PRIME OBJECTIVES OF THE POST: . To complement, appreciate and support the role of teachers and other professionals by undertaking work/care/support programmes which enables access to learning in the community as part of a teacher planned approach. To support the class teacher in the management of pu…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-0e29fb9a2362",
@@ -4225,6 +4353,32 @@
   "applyHost": "recruit.sampeople.co.uk"
  },
  {
+  "id": "j-5f18896341df",
+  "title": "Exams Officer",
+  "org": "Benton Park School",
+  "location": "Leeds",
+  "postcode": "LS19 6LX",
+  "pay": "£28.5",
+  "hours": "Full-time",
+  "posted": "2026-12-15",
+  "deadline": "2027-01-06",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/exams-officer-benton-park-school-leeds-west-yorkshire",
+  "source": "Teaching Vacancies",
+  "role": "Exams & invigilation",
+  "area": "Leeds",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 9,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Benton Park School is a thriving, inclusive comprehensive school located in Rawdon, on the outskirts of Leeds. With over 1,500 students—including a vibrant Sixth Form of over 200—we are proud to serve a diverse and supportive local community. Our recent move into a £28.5 million state-of-the-art bui…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-3ff2adbac199",
   "title": "Reading Lead",
   "org": "St Aidan's Church of England High School",
@@ -4244,8 +4398,11 @@
   ],
   "score": 9,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "At St Aidan’s Church of England High School, we believe that reading changes lives. The ability to read fluently and confidently unlocks the curriculum, enriches personal development and opens doors to future opportunity. For young people who struggle with reading, the consequences can be profound. …"
+  "seen": "2026-12-19",
+  "note": "At St Aidan’s Church of England High School, we believe that reading changes lives. The ability to read fluently and confidently unlocks the curriculum, enriches personal development and opens doors to future opportunity. For young people who struggle with reading, the consequences can be profound. …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-e2d3b942d6fa",
@@ -4293,8 +4450,11 @@
   ],
   "score": 9,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Are you an inspiring, solution focused pastoral or behaviour specialist ready to take the next step in your leadership journey? . Green Meadows Academy is seeking a dynamic Behaviour & Pupil Engagement Leader to join our dedicated team. Following a strategic review of our pastoral structure, we have…"
+  "seen": "2026-12-19",
+  "note": "Are you an inspiring, solution focused pastoral or behaviour specialist ready to take the next step in your leadership journey? . Green Meadows Academy is seeking a dynamic Behaviour & Pupil Engagement Leader to join our dedicated team. Following a strategic review of our pastoral structure, we have…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-096a93b86635",
@@ -4342,8 +4502,11 @@
   ],
   "score": 9,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Salary: Grade 5 (NJC 5-6) Actual Salary: £18,841 - £19,141 per annum. Contract: Permanent, term time only plus 5 days. Hours: 30 hours 30 minutes, Monday, Tuesday, Thursday and Friday 9.10am – 3.30pm and Wednesday 8.40am – 3.30pm. Closing Date: Friday 8th January 2027 at 9am. Interview: Wednesday 20…"
+  "seen": "2026-12-19",
+  "note": "Salary: Grade 5 (NJC 5-6) Actual Salary: £18,841 - £19,141 per annum. Contract: Permanent, term time only plus 5 days. Hours: 30 hours 30 minutes, Monday, Tuesday, Thursday and Friday 9.10am – 3.30pm and Wednesday 8.40am – 3.30pm. Closing Date: Friday 8th January 2027 at 9am. Interview: Wednesday 20…",
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0972li.webitrent.com"
  },
  {
   "id": "j-bed008849432",
@@ -4417,8 +4580,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Are you considering a career working with young people? This entry level role is ideal for you! . Our Opportunity . We are seeking to appoint a Cover Supervisor to join our team. What is a Cover Supervisor? You will provide cover for short term absences, delivering tasks to students as set out by th…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through agency site",
+  "applyKind": "portal",
+  "applyHost": "nycjobs.engageats.co.uk"
  },
  {
   "id": "j-4b3efc744c55",
@@ -4522,8 +4686,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "To contribute to the academy’s early help and support for families. To work directly with parents and students to support engagement in academy life, this will include supporting access to early help services, attendance interventions and supporting with transitions in and out of the academy. To man…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (recruit.sampeople.co.uk)",
+  "applyKind": "site",
+  "applyHost": "recruit.sampeople.co.uk"
  },
  {
   "id": "j-912b4828d801",
@@ -4545,8 +4710,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Boston Spa Academy is seeking to recruit an inspirational colleague to the role of Personal Progression Tutor. This role is of great importance to our work as an academy - the successful applicant will provide high quality and personalised pastoral support to the young people of our sixth form, with…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.tgat.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.tgat.org.uk"
  },
  {
   "id": "j-1a5941003dae",
@@ -4636,8 +4802,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Has a recognised Early Years qualification, ideally Level 3. Has experience of working with young children. Is enthusiastic, patient, caring and creative. Understands the importance of learning through play. Can work effectively as part of a small, dedicated team. Is committed to safeguarding and pr…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-e7685a1a6de8",
@@ -4661,8 +4828,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The Ruth Gorse Academy is seeking to appoint a dedicated, resilient and highly motivated Attendance Officer to join our pastoral team. This is a key role within the academy, focused on promoting excellent attendance and punctuality, ensuring that every student has the opportunity to achieve their fu…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.ruthgorse.leeds.sch.uk)",
+  "applyKind": "site",
+  "applyHost": "www.ruthgorse.leeds.sch.uk"
  },
  {
   "id": "j-81b33b1c92af",
@@ -4688,8 +4856,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Who we’re looking for . We’re looking for a dedicated individual to provide tailored support to our pupils. You will be committed to making a positive difference to young people’s lives and in supporting and developing their learning. Your intervention will help enable an outstanding learning enviro…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through Jobtrain",
+  "applyKind": "portal",
+  "applyHost": "www.jobtrain.co.uk"
  },
  {
   "id": "j-65f89bfa4d78",
@@ -4709,8 +4878,10 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Working alongside the SENDCO and Deputy SENDCO you will be required to work with students from KS3 and KS4 with the overarching aim to support our pupils to achieve their full potential. Specialism in SEMH is preferred but we are open to applicants with a variety of experience. As well as delivering…"
+  "seen": "2026-12-19",
+  "note": "Working alongside the SENDCO and Deputy SENDCO you will be required to work with students from KS3 and KS4 with the overarching aim to support our pupils to achieve their full potential. Specialism in SEMH is preferred but we are open to applicants with a variety of experience. As well as delivering…",
+  "apply": "Quick form on Teaching Vacancies",
+  "applyKind": "direct"
  },
  {
   "id": "j-d714ca654f5d",
@@ -4756,31 +4927,8 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Macaulay Primary Academy are looking to appoint a SEN Support Officer (SENSO) to join our academy in January 2027 on a part time, temporary basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North of England? If so,…"
- },
- {
-  "id": "j-22a0813ec23c",
-  "title": "Advanced Teaching Assistant",
-  "org": "George Pindar School",
-  "location": "Scarborough",
-  "postcode": "YO11 3LW",
-  "pay": "",
-  "hours": "Part-time / flexible",
-  "posted": "2026-12-08",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/advanced-teaching-assistant-64e2ad56-7fe1-4be9-9642-d97c9fb17456",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "York & North Yorkshire",
-  "flags": [
-   "Level 3 qualification asked"
-  ],
-  "reach": [],
-  "score": 8,
-  "found": "2026-12-18",
   "seen": "2026-12-19",
-  "note": "Following internal promotion, we are seeking to appoint 2 Advanced Teaching Assistants for 28.75 Hours per Week, on a Term Time only basis to join our team at George Pindar School. George Pindar School is an 11-16 secondary school situated in Scarborough. We are a proud and inclusive community where…",
+  "note": "Macaulay Primary Academy are looking to appoint a SEN Support Officer (SENSO) to join our academy in January 2027 on a part time, temporary basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North of England? If so,…",
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
@@ -4812,6 +4960,32 @@
   "applyHost": "mynewterm.com"
  },
  {
+  "id": "j-22a0813ec23c",
+  "title": "Advanced Teaching Assistant",
+  "org": "George Pindar School",
+  "location": "Scarborough",
+  "postcode": "YO11 3LW",
+  "pay": "",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-08",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/advanced-teaching-assistant-64e2ad56-7fe1-4be9-9642-d97c9fb17456",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "York & North Yorkshire",
+  "flags": [
+   "Level 3 qualification asked"
+  ],
+  "reach": [],
+  "score": 8,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Following internal promotion, we are seeking to appoint 2 Advanced Teaching Assistants for 28.75 Hours per Week, on a Term Time only basis to join our team at George Pindar School. George Pindar School is an 11-16 secondary school situated in Scarborough. We are a proud and inclusive community where…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-b75b73c7892f",
   "title": "Exam Invigilator",
   "org": "Tong Leadership Academy",
@@ -4831,8 +5005,11 @@
   ],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Who we’re looking for . We’re looking for a talented individual to provide an exceptional business support service to our pupils, teachers and wider stakeholders. As a key member of our school’s business support team, your expertise will help to deliver an outstanding learning environment for our yo…"
+  "seen": "2026-12-19",
+  "note": "Who we’re looking for . We’re looking for a talented individual to provide an exceptional business support service to our pupils, teachers and wider stakeholders. As a key member of our school’s business support team, your expertise will help to deliver an outstanding learning environment for our yo…",
+  "apply": "Through Jobtrain",
+  "applyKind": "portal",
+  "applyHost": "www.jobtrain.co.uk"
  },
  {
   "id": "j-912cb5b7399d",
@@ -4856,6 +5033,32 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "General Teaching Assistant - Forest Moor School . Are you passionate about making a real difference in the lives of vulnerable children? We are seeking a dedicated and proactive General Teaching Assistant to join our supportive team. About Us At Forest Moor School, we are dedicated to transforming l…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
+  "id": "j-3eea232557bc",
+  "title": "Higher Level Teaching Assistant",
+  "org": "Skelton Primary School",
+  "location": "York",
+  "postcode": "YO30 1YB",
+  "pay": "",
+  "hours": "Full-time",
+  "posted": "2026-12-10",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-4a33c443-6af9-4045-95d9-832d232b8bc5",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "York & North Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 8,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "We wish to appoint a permanent, enthusiastic and highly motivated Higher Level Teaching Assistant (HLTA) for 35 hours per week, term time only basis to join our team at Skelton Primary School to work within our Treetop SEND Provision and potentially cover PPA as and when required. This exciting role…",
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
@@ -4885,29 +5088,6 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
- },
- {
-  "id": "j-3eea232557bc",
-  "title": "Higher Level Teaching Assistant",
-  "org": "Skelton Primary School",
-  "location": "York",
-  "postcode": "YO30 1YB",
-  "pay": "",
-  "hours": "Full-time",
-  "posted": "2026-12-10",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-4a33c443-6af9-4045-95d9-832d232b8bc5",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "York & North Yorkshire",
-  "flags": [],
-  "reach": [
-   "Leeds"
-  ],
-  "score": 8,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We wish to appoint a permanent, enthusiastic and highly motivated Higher Level Teaching Assistant (HLTA) for 35 hours per week, term time only basis to join our team at Skelton Primary School to work within our Treetop SEND Provision and potentially cover PPA as and when required. This exciting role…"
  },
  {
   "id": "j-de636a8fb4d1",
@@ -4953,27 +5133,6 @@
   "found": "2026-12-18",
   "seen": "2026-12-18",
   "note": "At Rastrick High School we pride ourselves on providing a challenging and creative education and as a result, our student outcomes are among the top comprehensive schools in Calderdale and the wider region. We are an enriching and exciting place to work; we have superb students, committed and highly…"
- },
- {
-  "id": "j-d8b0cef6b67e",
-  "title": "Lunch Time Supervisor",
-  "org": "Holy Spirit Catholic Primary Academy",
-  "location": "Heckmondwike",
-  "postcode": "WF16 9EA",
-  "pay": "",
-  "hours": "Part-time / flexible",
-  "posted": "2026-12-15",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/lunch-time-supervisor-holy-spirit-catholic-primary-academy-heckmondwike-west-yorkshire",
-  "source": "Teaching Vacancies",
-  "role": "SEND & SEMH",
-  "area": "West Yorkshire",
-  "flags": [],
-  "reach": [],
-  "score": 8,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We are a thriving and happy school with a great team of staff, we have a strong family ethos and set high expectations. We pride ourselves on our friendly, caring & nurturing environment - enabling pupils to become polite, courteous individuals with strong moral understanding which is all firmly roo…"
  },
  {
   "id": "j-67e62ece4cdc",
@@ -5067,8 +5226,11 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We are looking for someone who:. Has experience of working with children or young people, particularly those with social, emotional, and mental health (SEMH) needs or challenging behaviour. Is calm, patient, and able to build positive relationships based on trust and respect. Has excellent communica…"
+  "seen": "2026-12-19",
+  "note": "We are looking for someone who:. Has experience of working with children or young people, particularly those with social, emotional, and mental health (SEMH) needs or challenging behaviour. Is calm, patient, and able to build positive relationships based on trust and respect. Has excellent communica…",
+  "apply": "School's own website (www.cravenprs.org.uk)",
+  "applyKind": "site",
+  "applyHost": "www.cravenprs.org.uk"
  },
  {
   "id": "j-f0742326776c",
@@ -5090,8 +5252,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Hold a recognised HLTA qualification alongside proven experience as a teaching assistant within a primary school setting. Act as an experienced primary school practitioner who actively enhances and develops the interaction, communication, and educational needs of all pupils. Utilise HLTA expertise a…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.collinghamschool.com)",
+  "applyKind": "site",
+  "applyHost": "www.collinghamschool.com"
  },
  {
   "id": "j-3ef3f7031a6e",
@@ -5115,32 +5278,6 @@
   "note": "Are you passionate about supporting children’s learning and development? Do you want to make a real difference in a vibrant and nurturing school community? . Greasbrough Primary School is looking to appoint an Early Years Practitioner to join our dedicated and enthusiastic team. This is a fantastic …"
  },
  {
-  "id": "j-d70f9a5469ff",
-  "title": "Exam Invigilator",
-  "org": "Colne Valley High School",
-  "location": "Huddersfield",
-  "postcode": "HD7 5SP",
-  "pay": "£13.70 per hour",
-  "hours": "Part-time / flexible",
-  "posted": "2026-12-14",
-  "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-d7b404e3-b84f-4235-b564-b70d98667bc9",
-  "source": "Teaching Vacancies",
-  "role": "Exams & invigilation",
-  "area": "West Yorkshire",
-  "flags": [],
-  "reach": [
-   "Leeds"
-  ],
-  "score": 8,
-  "found": "2026-12-18",
-  "seen": "2026-12-19",
-  "note": "Colne Valley High School . Exam Invigilator . Casual hours - as and when required . SCP5, £13.70 per hour . We are looking to recruit Exam Invigilators at Colne Valley High School, for our busy exam periods and for any internal exams we have which occur throughout the academic year. These roles are …",
-  "apply": "Through MyNewTerm",
-  "applyKind": "portal",
-  "applyHost": "mynewterm.com"
- },
- {
   "id": "j-4cce7301d31f",
   "title": "Exam Invigilator",
   "org": "St John Fisher Catholic Voluntary Academy",
@@ -5162,6 +5299,58 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "St John Fisher Catholic Voluntary Academy . Exam Invigilator . An exciting opportunity has arisen for reliable and attentive individuals to join our team as Exam Invigilators. We are looking for professional, vigilant, and organised individuals who can support the smooth running of examinations and …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
+  "id": "j-3ada951233b6",
+  "title": "Exam Invigilator",
+  "org": "Bradford Forster Academy",
+  "location": "Bradford",
+  "postcode": "BD4 8RG",
+  "pay": "£13.45 per hour",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-09",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-22271795-ffa3-44cf-bfd9-af84c137c77d",
+  "source": "Teaching Vacancies",
+  "role": "Exams & invigilation",
+  "area": "West Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 8,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Exam Invigilator . Casual contract . Start Date: TBC (during exam season) . Salary: £13.45 per hour plus holiday pay . Your statutory annual leave entitlement of 5.6 weeks (pro-rata) is calculated at 12.07% of your basic hourly rate and paid alongside your basic pay for each session worked. Bradford…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
+  "id": "j-d70f9a5469ff",
+  "title": "Exam Invigilator",
+  "org": "Colne Valley High School",
+  "location": "Huddersfield",
+  "postcode": "HD7 5SP",
+  "pay": "£13.70 per hour",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-14",
+  "deadline": "2027-01-04",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-d7b404e3-b84f-4235-b564-b70d98667bc9",
+  "source": "Teaching Vacancies",
+  "role": "Exams & invigilation",
+  "area": "West Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 8,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Colne Valley High School . Exam Invigilator . Casual hours - as and when required . SCP5, £13.70 per hour . We are looking to recruit Exam Invigilators at Colne Valley High School, for our busy exam periods and for any internal exams we have which occur throughout the academic year. These roles are …",
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
@@ -5278,8 +5467,11 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Are you passionate about removing learning barriers and enabling every student to reach their potential? Join us as a Teaching Assistant, working directly with teachers to implement tailored learning activities and provide essential academic and welfare support to individuals and small groups. This …"
+  "seen": "2026-12-19",
+  "note": "Are you passionate about removing learning barriers and enabling every student to reach their potential? Join us as a Teaching Assistant, working directly with teachers to implement tailored learning activities and provide essential academic and welfare support to individuals and small groups. This …",
+  "apply": "School's own website (fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com)",
+  "applyKind": "site",
+  "applyHost": "fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com"
  },
  {
   "id": "j-da6aaac69f7e",
@@ -5299,8 +5491,11 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "If you would like to work in a remarkable school and you have the personality, drive, resilience, and passion to work with amazing students and staff, then St Hugh’s is the place for you.We are seeking dedicated and enthusiastic individuals to join our team as soon as possible to work with students …"
+  "seen": "2026-12-19",
+  "note": "If you would like to work in a remarkable school and you have the personality, drive, resilience, and passion to work with amazing students and staff, then St Hugh’s is the place for you.We are seeking dedicated and enthusiastic individuals to join our team as soon as possible to work with students …",
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-ee37434cd33c",
@@ -5322,8 +5517,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are seeking dedicated and enthusiastic individuals to join our team as soon as possible to work with students aged 11–16 years who have complex learning, sensory, physical, communication, and educational needs. Under the close direction of the teacher or another senior member of staff, the main r…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-f0389b54a4a2",
@@ -5397,8 +5593,11 @@
   ],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Newsome Academy is a successful, oversubscribed secondary school, set in fabulous countryside in south Huddersfield. We have over 840 students and over 60 awesome teaching and support staff. We are very unique in the fact that we also have two specialist provisions - Hearing Impaired and Physically …"
+  "seen": "2026-12-19",
+  "note": "Newsome Academy is a successful, oversubscribed secondary school, set in fabulous countryside in south Huddersfield. We have over 840 students and over 60 awesome teaching and support staff. We are very unique in the fact that we also have two specialist provisions - Hearing Impaired and Physically …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-bbe921b23c1f",
@@ -5474,8 +5673,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The successful candidate will: - . Be enthusiastic and dedicated to working as part of our school team. Have a friendly, calm and caring attitude. Assist in the supervision of pupils at play. Be able to support the pupil’s social and emotional needs. Shares with teacher/colleagues issues of concern …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-63c5799139ff",
@@ -5497,8 +5697,11 @@
   ],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Main Duties and Responsibilities . Teaching and Student Support . Support teachers in practical and classroom activities across Dance, Drama, Music and Musical Theatre, including preparation, demonstrations and supervised group work. Provide appropriate support to individual students and small group…"
+  "seen": "2026-12-19",
+  "note": "Main Duties and Responsibilities . Teaching and Student Support . Support teachers in practical and classroom activities across Dance, Drama, Music and Musical Theatre, including preparation, demonstrations and supervised group work. Provide appropriate support to individual students and small group…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-2cfb702471dc",
@@ -5669,8 +5872,11 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "The successful candidate will work with teachers to support teaching and learning, providing general and specific assistance to pupils and staff under the direction and supervision of the classroom teacher. An interest in EYFS would be advantageous. Key Tasks and Responsibilities . Work with individ…"
+  "seen": "2026-12-19",
+  "note": "The successful candidate will work with teachers to support teaching and learning, providing general and specific assistance to pupils and staff under the direction and supervision of the classroom teacher. An interest in EYFS would be advantageous. Key Tasks and Responsibilities . Work with individ…",
+  "apply": "School's own website (thelaat.ciphr-irecruit.com)",
+  "applyKind": "site",
+  "applyHost": "thelaat.ciphr-irecruit.com"
  },
  {
   "id": "j-04288a44cb33",
@@ -5692,8 +5898,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are looking for someone who: . Has experience or interest in working with children in lower Key stage 2 . Has experience of working with children with additional needs . Is flexible, proactive, and keen to make a real difference to children’s development and well-being . Works well as part of a t…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-6182b4e57f36",
@@ -5713,8 +5920,11 @@
   "reach": [],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We require:• . Strong team people who are committed to excellence and high standards. • Good behaviour management and strong primary curriculum knowledge"
+  "seen": "2026-12-19",
+  "note": "We require:• . Strong team people who are committed to excellence and high standards. • Good behaviour management and strong primary curriculum knowledge",
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-417da071371e",
@@ -5736,8 +5946,11 @@
   ],
   "score": 8,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We are looking for a friendly, enthusiastic and caring After School Wrap-Around Club Leader to join St Mary's Catholic Primary Academy staff team and lead our newly developed school based After School Wrap-Around Club. The successful candidate will be responsible for providing a safe, welcoming and …"
+  "seen": "2026-12-19",
+  "note": "We are looking for a friendly, enthusiastic and caring After School Wrap-Around Club Leader to join St Mary's Catholic Primary Academy staff team and lead our newly developed school based After School Wrap-Around Club. The successful candidate will be responsible for providing a safe, welcoming and …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-606e612c28fa",
@@ -5858,8 +6071,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We have an exciting opportunity for a SEND Data and Funding Officer to join our fantastic Additional Learning Support team. We’re looking for an enthusiastic and motivated professional to assist the Head of Inclusion with implementing and coordinating robust systems, procedures and guidelines to imp…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
  },
  {
   "id": "j-2cebcfd6ab71",
@@ -5881,8 +6095,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "NJC Grade B1 - B3, Scale Points 4 - 11 . Actual Salary £18,540.069 - £20,717.88 Per Annum . Permanent . Term Time Only, Plus 2 Additional Days . 31 Hours Per Week . Prince Henry's are seeking to appoint a Teaching Assistant to join the Inclusion Team. The purpose of this role is to support teachers …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.collaborativelearningtrust.com)",
+  "applyKind": "site",
+  "applyHost": "www.collaborativelearningtrust.com"
  },
  {
   "id": "j-9b22fa6a65e0",
@@ -5906,8 +6121,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Salary: Band C (NJC point 4-6) Actual Salary: £18,250 - £18,833 per annum. Contract: Permanent, term time only. Hours: 30.83 Hours per week. Monday to Friday 08:35 – 15:15. Closing Date: Monday 11th January 2027 at 9am. Start Date: As soon as your notice period allows. We reserve the right to close …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0972li.webitrent.com"
  },
  {
   "id": "j-d05492cc4fba",
@@ -6037,8 +6253,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The successful candidate will be required to: . Have a TA2 qualification equivalent or higher . Have a good standard in Literacy & Numeracy . Have the ability to communicate effectively with pupils, parents, staff and outside agencies . Have knowledge and experience of SEND, SEMH, Speech, Language &…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (northlincs.current-vacancies.com)",
+  "applyKind": "site",
+  "applyHost": "northlincs.current-vacancies.com"
  },
  {
   "id": "j-bebaa4691a2e",
@@ -6229,8 +6446,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are looking for a Trainer Assessor in Electrical Installation to join our team, where you will support apprentices to succeed and achieve their highest potential. This opportunity will allow you to pass on your electrical experience, knowledge, skills and ideas to young people, to support them to…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
  },
  {
   "id": "j-5cff14c4e774",
@@ -6330,8 +6548,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "The Governing Body of Corpus Christi Federation wishes to appoint an excellent practitioner to join our . dedicated team. We need an outstanding HLTA who will be responsible for preparing (within the framework . set by the teacher) and delivering high quality learning activities for whole classes to…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (the-federation-of-corpus-christi.secure-primarysite.net)",
+  "applyKind": "site",
+  "applyHost": "the-federation-of-corpus-christi.secure-primarysite.net"
  },
  {
   "id": "j-af97c972c0cf",
@@ -6427,8 +6646,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Why choose Dixons Cottingley Academy?. We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop and grow your career . Supportive line management; one team focused on fairness . …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0354li.webitrent.com"
  },
  {
   "id": "j-5467a4fcf04f",
@@ -6450,8 +6670,11 @@
   ],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Who we’re looking for . We’re looking for a dedicated individual to provide tailored support to our pupils. You will be committed to making a positive difference to young people’s lives and in supporting and developing their learning. Your intervention will help enable an outstanding learning enviro…"
+  "seen": "2026-12-19",
+  "note": "Who we’re looking for . We’re looking for a dedicated individual to provide tailored support to our pupils. You will be committed to making a positive difference to young people’s lives and in supporting and developing their learning. Your intervention will help enable an outstanding learning enviro…",
+  "apply": "Through Jobtrain",
+  "applyKind": "portal",
+  "applyHost": "www.jobtrain.co.uk"
  },
  {
   "id": "j-5a6f3632d447",
@@ -6500,26 +6723,6 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
- },
- {
-  "id": "j-90bf9325fe94",
-  "title": "Inclusion Practitioner",
-  "org": "Heart of Yorkshire Education Group",
-  "location": "Wakefield",
-  "postcode": "WF1 2DH",
-  "pay": "",
-  "hours": "Part-time / flexible",
-  "posted": "2026-11-12",
-  "deadline": "2027-01-03",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/inclusion-practitioner-heart-of-yorkshire-education-group",
-  "source": "Teaching Vacancies",
-  "role": "SEND & SEMH",
-  "area": "West Yorkshire",
-  "flags": [],
-  "score": 7,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "If you want to make a difference and are looking for a fulfilling career and role, we are looking for an Inclusion Practitioner with drive and enthusiasm who have direct experience of working with and motivating students. If you would like to work in an educational setting and you are caring, patien…"
  },
  {
   "id": "j-2dfda047dc60",
@@ -6614,6 +6817,30 @@
   "note": "Have a diverse set of skills which will enable you tobe flexibleworking in the classroom. • Be passionate about teaching and learning • Be able to work creatively and strategically andcollaborate withteachers • Be an innovative and reflective practitioner who iskeen to learn • Be positive, with a ‘c…",
   "apply": "Quick form on Teaching Vacancies",
   "applyKind": "direct"
+ },
+ {
+  "id": "j-d8b0cef6b67e",
+  "title": "Lunch Time Supervisor",
+  "org": "Holy Spirit Catholic Primary Academy",
+  "location": "Heckmondwike",
+  "postcode": "WF16 9EA",
+  "pay": "",
+  "hours": "Part-time / flexible",
+  "posted": "2026-12-15",
+  "deadline": "2027-01-03",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/lunch-time-supervisor-holy-spirit-catholic-primary-academy-heckmondwike-west-yorkshire",
+  "source": "Teaching Vacancies",
+  "role": "SEND & SEMH",
+  "area": "West Yorkshire",
+  "flags": [],
+  "reach": [],
+  "score": 7,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "We are a thriving and happy school with a great team of staff, we have a strong family ethos and set high expectations. We pride ourselves on our friendly, caring & nurturing environment - enabling pupils to become polite, courteous individuals with strong moral understanding which is all firmly roo…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-cb6e948277d9",
@@ -6754,8 +6981,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Job Description for Cover Supervisor. Responsible to: Deputy Headteacher. Based at: Dinnington High School. Paid on: Band F of the Support Staff Spine. OVERALL PURPOSE OF THE POST. Be prepared to work in accordance with the academy policies to maintain the highest standards if professionalism. Suppo…"
+  "seen": "2026-12-19",
+  "note": "Job Description for Cover Supervisor. Responsible to: Deputy Headteacher. Based at: Dinnington High School. Paid on: Band F of the Support Staff Spine. OVERALL PURPOSE OF THE POST. Be prepared to work in accordance with the academy policies to maintain the highest standards if professionalism. Suppo…",
+  "apply": "School's own website (nclt.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "nclt.ac.uk"
  },
  {
   "id": "j-5a04f2dd03dc",
@@ -6891,8 +7121,10 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "❑Support children's learning and development through play-based, adult-led and child-initiated activities. ❑Provide targeted support for children with SEND, including those with EHCPs. ❑Deliver interventions and implement provision plans and reasonable adjustments. ❑Promote children's communication,…"
+  "seen": "2026-12-19",
+  "note": "❑Support children's learning and development through play-based, adult-led and child-initiated activities. ❑Provide targeted support for children with SEND, including those with EHCPs. ❑Deliver interventions and implement provision plans and reasonable adjustments. ❑Promote children's communication,…",
+  "apply": "Quick form on Teaching Vacancies",
+  "applyKind": "direct"
  },
  {
   "id": "j-44ca0f5e08d8",
@@ -6935,8 +7167,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-2c5ac07489c8",
@@ -6956,8 +7189,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …"
+  "seen": "2026-12-19",
+  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …",
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-e7ef8caab1ef",
@@ -6977,8 +7213,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …"
+  "seen": "2026-12-19",
+  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …",
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-4b58011a984e",
@@ -6998,8 +7237,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …"
+  "seen": "2026-12-19",
+  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …",
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-2d58e1c9d322",
@@ -7019,11 +7261,14 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …"
+  "seen": "2026-12-19",
+  "note": "You will…. You will have the personal skills and experience to be able to effectively support students, dealing with challenging behaviour when it arises, and helping them to develop their own coping strategies. You will have experience supporting students in an educational setting and knowledge of …",
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
-  "id": "j-956be85c87b7",
+  "id": "j-72e11cfcd420",
   "title": "Level 2 Teaching Assistant",
   "org": "Cambridge Park Academy",
   "location": "Grimsby",
@@ -7032,16 +7277,16 @@
   "hours": "Full-time",
   "posted": "2026-12-18",
   "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/level-2-teaching-assistant-421bdcb3-25ce-45bf-a905-103e74bef396",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/level-2-teaching-assistant-b0f8ab73-de96-44e5-a2c3-c089ec17666f",
   "source": "Teaching Vacancies",
   "role": "Teaching assistant",
   "area": "Across the Humber",
   "flags": [],
   "reach": [],
   "score": 7,
-  "found": "2026-12-19",
+  "found": "2026-12-18",
   "seen": "2026-12-19",
-  "note": "LEVEL 2 TEACHING ASSISTANT . CAMBRIDGE PARK ACADEMY . Scale point: 3 . Salary: £25,614 Full-time equivalent, £19,330 Actual salary . Hours of work: 32.5/week, Mon 8.40am - 4.30pm, Tues/Weds/Fri 8.40am - 3.10pm, Thurs 8.40am - 4.20pm . Contract: Permanent, Term-time + 5 training days . Start date: AS…",
+  "note": "LEVEL 2 TEACHING ASSISTANT . CAMBRIDGE PARK ACADEMY . Scale point: 3 . Salary: £25,614 Full-time equivalent, £19,330 Actual salary . Hours of work: 32.5/week, Mon 8.40am - 4.30pm, Tues/Weds/Fri 8.40am - 3.10pm, Thurs 8.40am - 4.20pm . Contract: Fixed term until December 2027, term time only plus 5 d…",
   "apply": "Through Eteach",
   "applyKind": "portal",
   "applyHost": "www.eteach.com"
@@ -7070,7 +7315,7 @@
   "applyKind": "direct"
  },
  {
-  "id": "j-72e11cfcd420",
+  "id": "j-956be85c87b7",
   "title": "Level 2 Teaching Assistant",
   "org": "Cambridge Park Academy",
   "location": "Grimsby",
@@ -7079,16 +7324,19 @@
   "hours": "Full-time",
   "posted": "2026-12-18",
   "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/level-2-teaching-assistant-b0f8ab73-de96-44e5-a2c3-c089ec17666f",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/level-2-teaching-assistant-421bdcb3-25ce-45bf-a905-103e74bef396",
   "source": "Teaching Vacancies",
   "role": "Teaching assistant",
   "area": "Across the Humber",
   "flags": [],
   "reach": [],
   "score": 7,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "LEVEL 2 TEACHING ASSISTANT . CAMBRIDGE PARK ACADEMY . Scale point: 3 . Salary: £25,614 Full-time equivalent, £19,330 Actual salary . Hours of work: 32.5/week, Mon 8.40am - 4.30pm, Tues/Weds/Fri 8.40am - 3.10pm, Thurs 8.40am - 4.20pm . Contract: Fixed term until December 2027, term time only plus 5 d…"
+  "found": "2026-12-19",
+  "seen": "2026-12-19",
+  "note": "LEVEL 2 TEACHING ASSISTANT . CAMBRIDGE PARK ACADEMY . Scale point: 3 . Salary: £25,614 Full-time equivalent, £19,330 Actual salary . Hours of work: 32.5/week, Mon 8.40am - 4.30pm, Tues/Weds/Fri 8.40am - 3.10pm, Thurs 8.40am - 4.20pm . Contract: Permanent, Term-time + 5 training days . Start date: AS…",
+  "apply": "Through Eteach",
+  "applyKind": "portal",
+  "applyHost": "www.eteach.com"
  },
  {
   "id": "j-a8e6832e412f",
@@ -7209,8 +7457,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Please refer to the job advert",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com)",
+  "applyKind": "site",
+  "applyHost": "fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com"
  },
  {
   "id": "j-010ca9da672c",
@@ -7281,8 +7530,10 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "- Provide targeted 1:1 support for a pupil with SEND and an EHCP, enabling them to access learning, develop independence and achieve agreed outcomes.- Implement provision, strategies and support outlined within the pupil's EHCP and support plans.- Support pupils' learning through individual, group a…"
+  "seen": "2026-12-19",
+  "note": "- Provide targeted 1:1 support for a pupil with SEND and an EHCP, enabling them to access learning, develop independence and achieve agreed outcomes.- Implement provision, strategies and support outlined within the pupil's EHCP and support plans.- Support pupils' learning through individual, group a…",
+  "apply": "Quick form on Teaching Vacancies",
+  "applyKind": "direct"
  },
  {
   "id": "j-d46ec39c8a77",
@@ -7302,8 +7553,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Morley Place Academy are looking to appoint a Teaching Assistant Level 1 to join our academy in January 2027 or as soon as possible on a part time, temporary basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North …"
+  "seen": "2026-12-19",
+  "note": "Morley Place Academy are looking to appoint a Teaching Assistant Level 1 to join our academy in January 2027 or as soon as possible on a part time, temporary basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-4e1da4a5d3e1",
@@ -7323,8 +7577,11 @@
   "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Main purpose of the Role . The Teaching Assistant will: . Work with class teachers to raise the learning and attainment of pupils . Promote pupils’ independence, self-esteem and social inclusion . Give support to pupils, individually or in groups, so they can access the curriculum, take part in lear…"
+  "seen": "2026-12-19",
+  "note": "Main purpose of the Role . The Teaching Assistant will: . Work with class teachers to raise the learning and attainment of pupils . Promote pupils’ independence, self-esteem and social inclusion . Give support to pupils, individually or in groups, so they can access the curriculum, take part in lear…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-a2b48bca336a",
@@ -7444,8 +7701,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We have an exciting opportunity to join a friendly, supportive, and positive team. The role is varied with lots of opportunity to develop new skills and knowledge. As a SEND Officer you will, provide a professional, efficient, and excellent customer focused service to coordinate processes related to…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
  },
  {
   "id": "j-b8bd5dd10115",
@@ -7620,8 +7878,11 @@
   ],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Cover Supervisor and Attendance Support . Lightcliffe Academy . Nature of Contract . Fixed Term (1 year), term time only, 38 weeks per year plus 5 days (39 weeks) . FTE Salary . GRADE C1, scp 12 - 17, £29,542 to £32,046 per annum, pro rata . Actual Salary . £24,036 - £26,073, based on 35 hours per w…"
+  "seen": "2026-12-19",
+  "note": "Cover Supervisor and Attendance Support . Lightcliffe Academy . Nature of Contract . Fixed Term (1 year), term time only, 38 weeks per year plus 5 days (39 weeks) . FTE Salary . GRADE C1, scp 12 - 17, £29,542 to £32,046 per annum, pro rata . Actual Salary . £24,036 - £26,073, based on 35 hours per w…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-77d53eacb6c7",
@@ -7718,8 +7979,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "For further information about the skills and experience required for the role, please follow the link to our recruitment website",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com)",
+  "applyKind": "site",
+  "applyHost": "fa-eqvg-saasfaprod1.fa.ocs.oraclecloud.com"
  },
  {
   "id": "j-41acff047966",
@@ -7873,7 +8135,7 @@
   "org": "The Skipton Academy",
   "location": "Skipton",
   "postcode": "BD23 1UQ",
-  "pay": "",
+  "pay": "£23,210.17 to £24,739.42 per annum",
   "hours": "Full-time",
   "posted": "2026-12-18",
   "deadline": "2027-01-11",
@@ -7882,10 +8144,14 @@
   "role": "SEND & SEMH",
   "area": "York & North Yorkshire",
   "flags": [],
+  "reach": [],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "SEND Intervention Facilitator Actual Annual Salary £23,210.17 to £24,739.42 per annum Scale Pay Point 7 (Range 7 - 11) Pattern of hours will be 37 hours each week - 8.00am to 4.00pm with a 30-minute unpaid lunch each day and an early finish one afternoon each week. Term time only, plus 3 days . Our …"
+  "seen": "2026-12-19",
+  "note": "SEND Intervention Facilitator Actual Annual Salary £23,210.17 to £24,739.42 per annum Scale Pay Point 7 (Range 7 - 11) Pattern of hours will be 37 hours each week - 8.00am to 4.00pm with a 30-minute unpaid lunch each day and an early finish one afternoon each week. Term time only, plus 3 days . Our …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-244d1233b072",
@@ -7907,8 +8173,11 @@
   ],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Teaching Assistant Apprentice . East Ardsley Primary Academy . 35 hours per week term time only plus 3 training days . Aged 18 or over first 6 months £8.00 per hour . Age 18 - 20 (after 6 months completed) £10.85 per hour . Age 21-22 (after 6 months completed) £12.71 per hour . Closing date: 11 Janu…"
+  "seen": "2026-12-19",
+  "note": "Teaching Assistant Apprentice . East Ardsley Primary Academy . 35 hours per week term time only plus 3 training days . Aged 18 or over first 6 months £8.00 per hour . Age 18 - 20 (after 6 months completed) £10.85 per hour . Age 21-22 (after 6 months completed) £12.71 per hour . Closing date: 11 Janu…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-de1e576e1bd6",
@@ -7984,8 +8253,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "St John the Baptist Catholic Primary School is looking to appoint a caring, enthusiastic and skilled Level 3 Teaching Assistant to join our support team. We are a warm, welcoming school with high expectations, and we are seeking someone who will help pupils participate fully in school life and achie…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0218li.webitrent.com"
  },
  {
   "id": "j-b88b949d1e41",
@@ -8062,6 +8332,32 @@
   "applyHost": "mynewterm.com"
  },
  {
+  "id": "j-d7cb06634d89",
+  "title": "Learning Support Assistant",
+  "org": "Lidget Green Academy",
+  "location": "Bradford",
+  "postcode": "BD7 2QN",
+  "pay": "",
+  "hours": "Full-time",
+  "posted": "2026-12-08",
+  "deadline": "2027-01-15",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-lidget-green-academy-bradford-west-yorkshire",
+  "source": "Teaching Vacancies",
+  "role": "Teaching assistant",
+  "area": "West Yorkshire",
+  "flags": [],
+  "reach": [
+   "Leeds"
+  ],
+  "score": 7,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "Are you committed to achieving the best outcomes for all pupils? Are you an outstanding practitioner with a real passion for exciting teaching and learning? We are looking for an experienced Nursery Learning Support Assistant as well as one for Year 2 to join our team, supporting 1:1 in our provisio…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-e4c6d78e1caa",
   "title": "SEND Integrated Resource Lead (Maternity Cover until Summer 2027)",
   "org": "Waverley Primary Academy",
@@ -8105,8 +8401,11 @@
   ],
   "score": 7,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Inspire our children and young people to make goals and plans that challenges their potential to be their best. Develop the knowledge, skills, and “tools” our children and young people need to achieve their goals. Nurture and empower our children and young people to have the confidence and resilienc…"
+  "seen": "2026-12-19",
+  "note": "Inspire our children and young people to make goals and plans that challenges their potential to be their best. Develop the knowledge, skills, and “tools” our children and young people need to achieve their goals. Nurture and empower our children and young people to have the confidence and resilienc…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-52fe8b5254a3",
@@ -8330,8 +8629,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Learning Support Assistant L2Job description . Why choose Dixons Cottingley Academy? . We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop and grow your career . Supportive …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0354li.webitrent.com"
  },
  {
   "id": "j-7ea9811e75f3",
@@ -8379,8 +8679,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Why choose Dixons Allerton Academy? . We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop and grow your career . Supportive line management; one team focused on fairness . E…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0354li.webitrent.com"
  },
  {
   "id": "j-6a73b895cf91",
@@ -8404,8 +8705,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Why choose Dixons Allerton Academy?. We believe that people, more than strategy, create value - we all belong and grow together . Focus on feedback and professional growth . Opportunities across our trust to develop and grow your career . Supportive line management; one team focused on fairness . Em…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through iTrent",
+  "applyKind": "portal",
+  "applyHost": "ce0354li.webitrent.com"
  },
  {
   "id": "j-9bc5a68c685b",
@@ -8518,8 +8820,11 @@
   "reach": [],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We are looking to appoint a Cover Supervisor for 37 Hours per Week, on a Term Time only basis to join our team at George Pindar School. George Pindar School is an 11-16 secondary school situated in Scarborough. We are a proud and inclusive community where colleagues are #proudtobepindar and where we…"
+  "seen": "2026-12-19",
+  "note": "We are looking to appoint a Cover Supervisor for 37 Hours per Week, on a Term Time only basis to join our team at George Pindar School. George Pindar School is an 11-16 secondary school situated in Scarborough. We are a proud and inclusive community where colleagues are #proudtobepindar and where we…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-a24178ad7218",
@@ -8608,8 +8913,11 @@
   "reach": [],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "We aim to reduce barriers to learning for our most vulnerable students through co-ordination of intervention and Teaching Assistant deployment. As a Teaching Assistant in our Academy, you work effectively with the ‘Quality of Education Team’ to support teachers’ strategies in order for all students …"
+  "seen": "2026-12-19",
+  "note": "We aim to reduce barriers to learning for our most vulnerable students through co-ordination of intervention and Teaching Assistant deployment. As a Teaching Assistant in our Academy, you work effectively with the ‘Quality of Education Team’ to support teachers’ strategies in order for all students …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-d90fac83350f",
@@ -8629,8 +8937,11 @@
   "reach": [],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Advanced Teaching Assistant - Be Part of Our Future Every young person deserves a fresh start. Every member of staff has the opportunity to make a difference. At Sunbeck, we are building a team for the future - could you be part of it? . The Sunbeck Centre is the Pupil Referral Service for Hambleton…"
+  "seen": "2026-12-19",
+  "note": "Advanced Teaching Assistant - Be Part of Our Future Every young person deserves a fresh start. Every member of staff has the opportunity to make a difference. At Sunbeck, we are building a team for the future - could you be part of it? . The Sunbeck Centre is the Pupil Referral Service for Hambleton…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-cfb938012bab",
@@ -8676,28 +8987,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Maltby Academy is seeking to appoint a confident, enthusiastic and organised Cover Supervisor to join our team. The successful candidate will play an important role in maintaining continuity of learning during teacher absence by supervising classes, delivering pre-planned learning activities and ens…",
-  "apply": "Check the advert",
-  "applyKind": "check"
- },
- {
-  "id": "j-3ada951233b6",
-  "title": "Exam Invigilator",
-  "org": "Bradford Forster Academy",
-  "location": "Bradford",
-  "postcode": "BD4 8RG",
-  "pay": "£13.45 per hour",
-  "hours": "Part-time / flexible",
-  "posted": "2026-12-09",
-  "deadline": "2027-01-04",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-22271795-ffa3-44cf-bfd9-af84c137c77d",
-  "source": "Teaching Vacancies",
-  "role": "Exams & invigilation",
-  "area": "West Yorkshire",
-  "flags": [],
-  "score": 6,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Exam Invigilator . Casual contract . Start Date: TBC (during exam season) . Salary: £13.45 per hour plus holiday pay . Your statutory annual leave entitlement of 5.6 weeks (pro-rata) is calculated at 12.07% of your basic hourly rate and paid alongside your basic pay for each session worked. Bradford…"
+  "apply": "School's own website (placepartnership.com)",
+  "applyKind": "site",
+  "applyHost": "placepartnership.com"
  },
  {
   "id": "j-f319b6b1aae8",
@@ -8719,8 +9011,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Ossett Academy and Sixth Form College are seeking to appoint professional, reliable and detail-orientated Exam Invigilators to support the administration and supervision of examinations throughout the academic year. A key aspect of the role will be ensuring that exams are conducted efficiently, fair…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (placepartnership.com)",
+  "applyKind": "site",
+  "applyHost": "placepartnership.com"
  },
  {
   "id": "j-044da0bc32b4",
@@ -8940,8 +9233,11 @@
   ],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "You will manage the full examinations cycle, from candidate entries and timetables through to results, certificates and post-results services. Working closely with curriculum leaders, the SENDCo, pastoral colleagues, invigilators and awarding organisations, you will ensure that examinations are cond…"
+  "seen": "2026-12-19",
+  "note": "You will manage the full examinations cycle, from candidate entries and timetables through to results, certificates and post-results services. Working closely with curriculum leaders, the SENDCo, pastoral colleagues, invigilators and awarding organisations, you will ensure that examinations are cond…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-5783531ef94e",
@@ -9030,8 +9326,11 @@
   "reach": [],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Morley Place Academy are looking to appoint two Breakfast Club Assistants to join our academy in January 2027 on a permanent, part-time basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North of England? If so, thi…"
+  "seen": "2026-12-19",
+  "note": "Morley Place Academy are looking to appoint two Breakfast Club Assistants to join our academy in January 2027 on a permanent, part-time basis. Do you want to work for a Trust that is transforming educational outcomes for students in some of the most deprived areas in the North of England? If so, thi…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-18b8275bcfd7",
@@ -9053,8 +9352,11 @@
   "reach": [],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Higher Level Teaching Assistant - Candidate needs to have level 3 EYFS qualification . Location: Braeburn Primary . Hours: 32.5 hours per week, Monday to Friday 8:00am - 3:30pm . Salary: £31,015 - £33,673 . Actual salary: £23,575 - £25,596 . Contract: Permanent . Are you Teaching Assistant who is re…"
+  "seen": "2026-12-19",
+  "note": "Higher Level Teaching Assistant - Candidate needs to have level 3 EYFS qualification . Location: Braeburn Primary . Hours: 32.5 hours per week, Monday to Friday 8:00am - 3:30pm . Salary: £31,015 - £33,673 . Actual salary: £23,575 - £25,596 . Contract: Permanent . Are you Teaching Assistant who is re…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-9f04eab45bd8",
@@ -9151,8 +9453,11 @@
   ],
   "score": 6,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "re you passionate about engineering, hands on learning, and helping the next generation of Engineers progress and achieve?. We are looking for a skilled and motivated Workshop Facilitator to play a key role in the delivery of our Engineering curriculum. You’ll be at the heart of a busy environment, …"
+  "seen": "2026-12-19",
+  "note": "re you passionate about engineering, hands on learning, and helping the next generation of Engineers progress and achieve?. We are looking for a skilled and motivated Workshop Facilitator to play a key role in the delivery of our Engineering curriculum. You’ll be at the heart of a busy environment, …",
+  "apply": "School's own website (candidate.heartofyorkshirecareers.co.uk)",
+  "applyKind": "site",
+  "applyHost": "candidate.heartofyorkshirecareers.co.uk"
  },
  {
   "id": "j-0338d8e1d916",
@@ -9223,8 +9528,9 @@
   "found": "2026-12-19",
   "seen": "2026-12-19",
   "note": "You will…. To be successful you will need to have a demonstrable track record of delivery on inclusive curriculum and additional learning support. You will be responsible for ensuring students benefit from a curriculum that meets their individual needs and supports their aspirations for skills, work…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-43d487034ce8",
@@ -9267,8 +9573,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Ossett Academy & Sixth Form College is seeking a dedicated, enthusiastic and compassionate Inclusion Learning Mentor to join our team. This is an exciting opportunity for an individual who is passionate about making a positive difference to the lives of young people, particularly those who face barr…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "Through HireRoad",
+  "applyKind": "portal",
+  "applyHost": "app.hireroadrecruit.com"
  },
  {
   "id": "j-20bac6064763",
@@ -9289,27 +9596,6 @@
   "found": "2026-12-18",
   "seen": "2026-12-18",
   "note": "Teaching Assistant: Level 2 . Location: Lakeside Primary . Hours: 30 total hours per week, to be worked during the school term time . Monday to Friday 8:45am - 3:15pm with half an hour for lunch . This is a dual role with 27.5 hours as Teaching Assistant Level 2 and 2.5 hours as Midday Supervisory A…"
- },
- {
-  "id": "j-5132975945a0",
-  "title": "Thrive Assistant",
-  "org": "Edward Heneage Primary Academy",
-  "location": "Grimsby",
-  "postcode": "DN32 9HL",
-  "pay": "£28,153 per annum",
-  "hours": "Full-time",
-  "posted": "2026-12-15",
-  "deadline": "2027-01-12",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/thrive-assistant-edward-heneage-primary-academy",
-  "source": "Teaching Vacancies",
-  "role": "Mentoring & pastoral",
-  "area": "Across the Humber",
-  "flags": [],
-  "reach": [],
-  "score": 6,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "This is an exciting opportunity for someone who is committed to supporting children’s social, emotional and mental health needs and understands the importance of emotional wellbeing in enabling pupils to successfully access education. The successful candidate will support the delivery of class Thriv…"
  },
  {
   "id": "j-31c06559137d",
@@ -9426,8 +9712,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "We are currently looking for more invigilators to help oversee our exams. Working as a team, invigilators contribute to ensuring a calm environment for the exams, giving candidates confidence in the process. They ensure the right candidates are in the right place and give out vital information such …",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (nclt.ac.uk)",
+  "applyKind": "site",
+  "applyHost": "nclt.ac.uk"
  },
  {
   "id": "j-da624828087f",
@@ -9638,8 +9925,11 @@
   "reach": [],
   "score": 5,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Rainbow Forge primary Academy, part of L.E.A.D. Academy Trust, is seeking a dedicated and enthusiastic Teaching Assistant to join our committed team. This is an exciting opportunity to support pupils’ learning, wellbeing, and development, helping every child to reach their full potential. Key respon…"
+  "seen": "2026-12-19",
+  "note": "Rainbow Forge primary Academy, part of L.E.A.D. Academy Trust, is seeking a dedicated and enthusiastic Teaching Assistant to join our committed team. This is an exciting opportunity to support pupils’ learning, wellbeing, and development, helping every child to reach their full potential. Key respon…",
+  "apply": "School's own website (recruit.sampeople.co.uk)",
+  "applyKind": "site",
+  "applyHost": "recruit.sampeople.co.uk"
  },
  {
   "id": "j-fdab11ae975b",
@@ -9857,8 +10147,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "An exciting opportunity has arisen at Sir Thomas Wharton Academy for an exceptional Teaching Assistant to work with an experienced and highly motivated team of professionals. Sir Thomas Wharton Academy already has a strong team of professionals delivering high-quality learning in and out of the clas…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (placepartnership.com)",
+  "applyKind": "site",
+  "applyHost": "placepartnership.com"
  },
  {
   "id": "j-b247a8bd87ce",
@@ -9878,8 +10169,11 @@
   "reach": [],
   "score": 5,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Birley Spa Primary Academy, part of L.E.A.D. Academy Trust, is seeking a dedicated and enthusiastic Teaching Assistant to join our committed team. This is an exciting opportunity to support pupils’ learning, wellbeing, and development, helping every child to reach their full potential. Key responsib…"
+  "seen": "2026-12-19",
+  "note": "Birley Spa Primary Academy, part of L.E.A.D. Academy Trust, is seeking a dedicated and enthusiastic Teaching Assistant to join our committed team. This is an exciting opportunity to support pupils’ learning, wellbeing, and development, helping every child to reach their full potential. Key responsib…",
+  "apply": "School's own website (recruit.sampeople.co.uk)",
+  "applyKind": "site",
+  "applyHost": "recruit.sampeople.co.uk"
  },
  {
   "id": "j-2efc62a631ed",
@@ -9901,8 +10195,11 @@
   "reach": [],
   "score": 5,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "JOB TITLE: Teaching Assistant (Level 3) . BASE: Tinsley Meadows Primary Academy . EMPLOYER: Five Rivers Multi Academy Trust . CONTRACT: Fixed Term until 31.08.27 . HOURS: 34 hours per week (full time) . WEEKS PER YEAR: 39 weeks per year . GRADE / SALARY: Grade 4 (£27,275 - £29,542) pro rata - £21,55…"
+  "seen": "2026-12-19",
+  "note": "JOB TITLE: Teaching Assistant (Level 3) . BASE: Tinsley Meadows Primary Academy . EMPLOYER: Five Rivers Multi Academy Trust . CONTRACT: Fixed Term until 31.08.27 . HOURS: 34 hours per week (full time) . WEEKS PER YEAR: 39 weeks per year . GRADE / SALARY: Grade 4 (£27,275 - £29,542) pro rata - £21,55…",
+  "apply": "School's own website (recruit.sampeople.co.uk)",
+  "applyKind": "site",
+  "applyHost": "recruit.sampeople.co.uk"
  },
  {
   "id": "j-67397187346d",
@@ -9972,26 +10269,6 @@
   "found": "2026-12-18",
   "seen": "2026-12-18",
   "note": "Are you someone who wants to help young people shape their future and achieve their best outcomes? Every student deserves someone in their corner helping them turn big ambitions into real-world plans. At Lift Firth Park, we are looking for an approachable, inspiring Careers Advisor to join us on a p…"
- },
- {
-  "id": "j-b49fbd1aae7d",
-  "title": "Learning Support Assistant",
-  "org": "West Specialist Inclusive Learning Centre",
-  "location": "Pudsey",
-  "postcode": "LS28 6HL",
-  "pay": "",
-  "hours": "Full-time",
-  "posted": "2026-12-08",
-  "deadline": "2027-01-06",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-fb255501-8876-4ca9-a314-cf4ec44e57f6",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "West Yorkshire",
-  "flags": [],
-  "score": 5,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Learning Support Assistants . Explore Pathway at Milestone - Early Years and Key Stage 1 . Bring your enthusiasm. Develop your skills. Make a difference. Permanent; 31.5 hours per week; term time only . Pay grade: B1, points 4-6. Do you love helping young children learn through play? Whether you bri…"
  },
  {
   "id": "j-41258d828cb4",
@@ -10288,6 +10565,30 @@
   "applyHost": "mynewterm.com"
  },
  {
+  "id": "j-5132975945a0",
+  "title": "Thrive Assistant",
+  "org": "Edward Heneage Primary Academy",
+  "location": "Grimsby",
+  "postcode": "DN32 9HL",
+  "pay": "£28,153 per annum",
+  "hours": "Full-time",
+  "posted": "2026-12-15",
+  "deadline": "2027-01-12",
+  "url": "https://teaching-vacancies.service.gov.uk/jobs/thrive-assistant-edward-heneage-primary-academy",
+  "source": "Teaching Vacancies",
+  "role": "Mentoring & pastoral",
+  "area": "Across the Humber",
+  "flags": [],
+  "reach": [],
+  "score": 5,
+  "found": "2026-12-18",
+  "seen": "2026-12-19",
+  "note": "This is an exciting opportunity for someone who is committed to supporting children’s social, emotional and mental health needs and understands the importance of emotional wellbeing in enabling pupils to successfully access education. The successful candidate will support the delivery of class Thriv…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
+ },
+ {
   "id": "j-5b40d412ae48",
   "title": "Level 3 Teaching Assistant",
   "org": "Forge Valley School & Sixth Form",
@@ -10338,26 +10639,6 @@
   "apply": "Through MyNewTerm",
   "applyKind": "portal",
   "applyHost": "mynewterm.com"
- },
- {
-  "id": "j-d7cb06634d89",
-  "title": "Learning Support Assistant",
-  "org": "Lidget Green Academy",
-  "location": "Bradford",
-  "postcode": "BD7 2QN",
-  "pay": "",
-  "hours": "Full-time",
-  "posted": "2026-12-08",
-  "deadline": "2027-01-15",
-  "url": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-lidget-green-academy-bradford-west-yorkshire",
-  "source": "Teaching Vacancies",
-  "role": "Teaching assistant",
-  "area": "West Yorkshire",
-  "flags": [],
-  "score": 5,
-  "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Are you committed to achieving the best outcomes for all pupils? Are you an outstanding practitioner with a real passion for exciting teaching and learning? We are looking for an experienced Nursery Learning Support Assistant as well as one for Year 2 to join our team, supporting 1:1 in our provisio…"
  },
  {
   "id": "j-9a3a8f782aea",
@@ -10625,8 +10906,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Key Responsibilities. Statutory Casework & ePEP Management: Coordinate, schedule, chair, and complete statutory ePEPs within statutory timeframes, liaising with social workers, Virtual School Headteachers, foster carers, personal advisers (PAs), and curriculum teams. Portal & Data Systems Management…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-86c62a561d2d",
@@ -10775,8 +11057,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "You will…. You will be an experienced lecturer, or course leader within the area of engineering and / or electrical installations, with a proven track record of excellent educational outcomes with strong knowledge of curriculum intent, quality assurance processes, and data tracking within Further Ed…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-3afc1db7bf79",
@@ -10826,8 +11109,9 @@
   "found": "2026-12-18",
   "seen": "2026-12-19",
   "note": "Ossett Academy & Sixth Form College is seeking to appoint an enthusiastic, motivated and dedicated Post 16 Progress Tutor to join our established Sixth Form team. This is an exciting opportunity for an individual who is passionate about supporting young people to achieve their full academic and pers…",
-  "apply": "Check the advert",
-  "applyKind": "check"
+  "apply": "School's own website (placepartnership.com)",
+  "applyKind": "site",
+  "applyHost": "placepartnership.com"
  },
  {
   "id": "j-a0841b2ae939",
@@ -10921,8 +11205,11 @@
   "reach": [],
   "score": 4,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Family Liaison and Welfare Officer . Salary Scale: Grade 7 . Role Type: Full Time Permanent - 37 hours per week, Term Time plus 2 days . Required from: February 2027 . Campsmount is a successful 11-18 Academy situated in a semi-rural area on the outskirts of Doncaster and benefits from an attractive…"
+  "seen": "2026-12-19",
+  "note": "Family Liaison and Welfare Officer . Salary Scale: Grade 7 . Role Type: Full Time Permanent - 37 hours per week, Term Time plus 2 days . Required from: February 2027 . Campsmount is a successful 11-18 Academy situated in a semi-rural area on the outskirts of Doncaster and benefits from an attractive…",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-396fbe3ff74c",
@@ -10944,8 +11231,11 @@
   "reach": [],
   "score": 3,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Are you an experienced electrical professional with a passion for teaching?. Do you want to train the next generation of engineers?. Turn your industry expertise into a rewarding career. What you will do:. Make a difference: Inspire and guide enthusiastic learners starting their careers. Rewarding w…"
+  "seen": "2026-12-19",
+  "note": "Are you an experienced electrical professional with a passion for teaching?. Do you want to train the next generation of engineers?. Turn your industry expertise into a rewarding career. What you will do:. Make a difference: Inspire and guide enthusiastic learners starting their careers. Rewarding w…",
+  "apply": "School's own website (www.rnngroup.co.uk)",
+  "applyKind": "site",
+  "applyHost": "www.rnngroup.co.uk"
  },
  {
   "id": "j-790ccdb2f105",
@@ -11016,8 +11306,11 @@
   "reach": [],
   "score": 2,
   "found": "2026-12-18",
-  "seen": "2026-12-18",
-  "note": "Please Note: Springwell Alternative Academy is based in Kendray. Our address is: Springwell Alternative Academy, Springwell Centre, Kendray, Barnsley, S70 3LB. ABOUT US . Springwell Learning Community is the umbrella name for Springwell Special Academy and Springwell Alternative Academy. Springwell …"
+  "seen": "2026-12-19",
+  "note": "Please Note: Springwell Alternative Academy is based in Kendray. Our address is: Springwell Alternative Academy, Springwell Centre, Kendray, Barnsley, S70 3LB. ABOUT US . Springwell Learning Community is the umbrella name for Springwell Special Academy and Springwell Alternative Academy. Springwell …",
+  "apply": "Through MyNewTerm",
+  "applyKind": "portal",
+  "applyHost": "mynewterm.com"
  },
  {
   "id": "j-6bdea3773e92",
