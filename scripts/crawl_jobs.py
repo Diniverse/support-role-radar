@@ -572,17 +572,6 @@ def main():
                 j[k2] = old[k2]
         fresh[j["id"]] = j
 
-    # How to apply: check each Teaching Vacancies job once (cached afterwards).
-    checked = 0
-    for j in fresh.values():
-        if j["source"] != "Teaching Vacancies" or j.get("applyKind") not in (None, "check") or checked >= 600:
-            continue
-        apply_method(j); checked += 1
-        time.sleep(0.4)
-    kinds = {}
-    for j in fresh.values():
-        kinds[j.get("apply", "?").split(" (")[0]] = kinds.get(j.get("apply", "?").split(" (")[0], 0) + 1
-    log(f"Apply checks: {checked} pages read. Methods: {kinds}")
 
     added = sum(1 for i in fresh if i not in known)
     # Keep jobs that dropped out of today's results if they are still open.
@@ -596,6 +585,17 @@ def main():
         elif j.get("seen", "") >= cutoff:
             fresh[i] = j
 
+    # How to apply: check each Teaching Vacancies job once (cached afterwards).
+    checked = 0
+    for j in fresh.values():
+        if j["source"] != "Teaching Vacancies" or j.get("applyKind") not in (None, "check") or checked >= 600:
+            continue
+        apply_method(j); checked += 1
+        time.sleep(0.4)
+    kinds = {}
+    for j in fresh.values():
+        kinds[j.get("apply", "?").split(" (")[0]] = kinds.get(j.get("apply", "?").split(" (")[0], 0) + 1
+    log(f"Apply checks: {checked} pages read. Methods: {kinds}")
     jobs = sorted(fresh.values(), key=lambda j: (-j.get("score", 0), j.get("deadline") or "9999", j["title"]))
     for j in jobs:
         j.pop("desc", None)
