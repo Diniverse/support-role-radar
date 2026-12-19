@@ -16,7 +16,7 @@ only, so it runs free on GitHub Actions.
 Run from the repo root:  python3 scripts/crawl_jobs.py
 Debug one source:        python3 scripts/crawl_jobs.py --only tv --debug
 """
-import base64, datetime, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request
+import base64, datetime, hashlib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -244,10 +244,12 @@ def teaching_vacancies():
             et = it.get("employmentType") or []
             hours = ", ".join(x.replace("_", " ").title() for x in (et if isinstance(et, list) else [et]))
             org = (it.get("hiringOrganization") or {}).get("name") or ""
-            out.append(make("Teaching Vacancies", it.get("url") or "", title, org,
-                            addr.get("addressLocality") or "", addr.get("postalCode") or "", pay, hours,
-                            (it.get("datePosted") or "")[:10], (it.get("validThrough") or "")[:10],
-                            it.get("description") or ""))
+            jj = make("Teaching Vacancies", it.get("url") or "", title, org,
+                      addr.get("addressLocality") or "", addr.get("postalCode") or "", pay, hours,
+                      (it.get("datePosted") or "")[:10], (it.get("validThrough") or "")[:10],
+                      it.get("description") or "")
+            jj["directApply"] = bool(it.get("directApply"))
+            out.append(jj)
         links = data.get("links") if isinstance(data.get("links"), dict) else {}
         page += 1
         if links.get("next"):
@@ -460,6 +462,68 @@ def reed():
     return out
 
 
+# ---------------------------------------------------------------- how to apply
+
+PORTALS = [("mynewterm", "MyNewTerm"), ("eteach", "Eteach"), ("tes.com", "TES"), ("jobsgopublic", "Jobs Go Public"),
+           ("myschoolportal", "school portal"), ("fusion", "school portal"), ("hireroad", "HireRoad"),
+           ("networx", "Networx"), ("oleeo", "Oleeo"), ("webitrent", "iTrent"), ("itrent", "iTrent"),
+           ("workday", "Workday"), ("jobtrain", "Jobtrain"), ("leeds.gov.uk", "Leeds City Council portal"),
+           ("hull.gov.uk", "Hull City Council portal"), ("hullcc.gov.uk", "Hull City Council portal"),
+           ("eastriding.gov.uk", "East Riding Council portal"), ("northyorks.gov.uk", "North Yorkshire Council portal"),
+           ("teachvac", "TeachVac"), ("engage", "agency site")]
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *a, **k):
+        return None
+
+
+def _location(url):
+    """Where Teaching Vacancies' /apply link sends people, without loading that site."""
+    op = urllib.request.build_opener(_NoRedirect)
+    try:
+        op.open(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30)
+    except urllib.error.HTTPError as e:
+        return e.headers.get("Location") or ""
+    except Exception:
+        return ""
+    return ""
+
+
+def apply_method(job):
+    """Fill job['apply'] (label) and job['applyKind'] (direct | portal | check)."""
+    if job.get("directApply"):
+        job["apply"], job["applyKind"] = "Quick form on Teaching Vacancies", "direct"
+        return
+    try:
+        page = fetch(job["url"])
+    except Exception as e:
+        log(f"  apply check failed {job['url']}: {e}")
+        job["apply"], job["applyKind"] = "Check the advert", "check"
+        return
+    text = clean(page).lower()
+    if "own website" in text or "external website" in text:
+        dest = _location(job["url"].rstrip("/") + "/apply")
+        host = urllib.parse.urlparse(dest).netloc.lower()
+        for key, name in PORTALS:
+            if key in host:
+                job["apply"], job["applyKind"], job["applyHost"] = f"Through {name}", "portal", host
+                return
+        job["apply"], job["applyKind"], job["applyHost"] = "School's own website" + (f" ({host})" if host else ""), ("site" if host else "check"), host
+        return
+    if re.search(r"(accepts|send|submit|return)[^.]{0,60}applications?[^.]{0,40}(by|via|to) email|email (your|the|a|completed)[^.]{0,30}application", text):
+        mail = re.search(r'href="mailto:([^"?]+)', page)
+        job["apply"], job["applyKind"] = "Email an application form" + (f" ({mail.group(1)})" if mail else ""), "direct"
+        return
+    if "apply for this job" in text or "start application" in text or "start your application" in text:
+        job["apply"], job["applyKind"] = "Quick form on Teaching Vacancies", "direct"
+        return
+    if DEBUG:
+        i = text.find("apply")
+        log(f"  apply unknown {job['url']}: …{text[max(0, i - 150):i + 250]}…")
+    job["apply"], job["applyKind"] = "Check the advert", "check"
+
+
 # ---------------------------------------------------------------- main
 
 def norm_key(j):
@@ -503,7 +567,22 @@ def main():
         j["found"] = old.get("found") or today
         j["seen"] = today
         j["note"] = j["desc"][:300] + ("…" if len(j["desc"]) > 300 else "")
+        for k2 in ("apply", "applyKind", "applyHost"):
+            if old.get(k2) and k2 not in j:
+                j[k2] = old[k2]
         fresh[j["id"]] = j
+
+    # How to apply: check each Teaching Vacancies job once (cached afterwards).
+    checked = 0
+    for j in fresh.values():
+        if j["source"] != "Teaching Vacancies" or j.get("applyKind") not in (None, "check") or checked >= 600:
+            continue
+        apply_method(j); checked += 1
+        time.sleep(0.4)
+    kinds = {}
+    for j in fresh.values():
+        kinds[j.get("apply", "?").split(" (")[0]] = kinds.get(j.get("apply", "?").split(" (")[0], 0) + 1
+    log(f"Apply checks: {checked} pages read. Methods: {kinds}")
 
     added = sum(1 for i in fresh if i not in known)
     # Keep jobs that dropped out of today's results if they are still open.
@@ -520,6 +599,7 @@ def main():
     jobs = sorted(fresh.values(), key=lambda j: (-j.get("score", 0), j.get("deadline") or "9999", j["title"]))
     for j in jobs:
         j.pop("desc", None)
+        j.pop("directApply", None)
     OUT.write_text(json.dumps(jobs, ensure_ascii=False, indent=1))
     META.write_text(json.dumps({"lastRun": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
                                 "added": added, "total": len(jobs), "sources": report}))
