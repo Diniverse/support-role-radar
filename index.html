@@ -186,6 +186,8 @@ footer a{color:var(--accent);font-weight:700}
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
   <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16V12l2-5h10l2 5v4z"/><circle cx="8" cy="16.5" r="1.6"/><circle cx="16" cy="16.5" r="1.6"/></symbol>
   <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L8 21l4-2 4 2-1-7.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/><path d="M11.5 13.5L20 4"/></symbol>
+  <symbol id="i-portal" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h5"/></symbol>
   <symbol id="i-agency" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2"/></symbol>
 </svg>
 
@@ -209,6 +211,7 @@ footer a{color:var(--accent);font-weight:700}
       <fieldset id="fReach"><legend><svg class="ico"><use href="#i-bus"/></svg>Getting there</legend></fieldset>
       <fieldset id="fRole"><legend><svg class="ico"><use href="#i-book"/></svg>Kind of role</legend></fieldset>
       <fieldset id="fArea"><legend><svg class="ico"><use href="#i-map"/></svg>Area</legend></fieldset>
+      <fieldset id="fApply"><legend><svg class="ico"><use href="#i-send"/></svg>How to apply</legend></fieldset>
       <fieldset id="fHours"><legend><svg class="ico"><use href="#i-clock"/></svg>Hours</legend></fieldset>
       <div class="pl-foot"><span id="lastRun" style="font-size:12.5px;color:var(--muted)">Loading…</span><button class="linkbtn" id="reset">Clear all</button></div>
       <fieldset><legend><svg class="ico"><use href="#i-pin"/></svg>Pinned links</legend>
@@ -256,7 +259,9 @@ const WATCH=[
  ["Tradewind","https://www.tradewindrecruitment.com/"],["Academics","https://www.academics.co.uk/"],["Hull College","https://www.hull-college.ac.uk/"],
  ["IntoUniversity","https://intouniversity.org/"],["CharityJob","https://www.charityjob.co.uk/"],["jobs.ac.uk","https://www.jobs.ac.uk/"]];
 const KEY_UI="srr-ui",KEY_ST="srr-status";
-const S={jobs:[],status:{},reach:"both",role:"",area:"",hours:"",q:"",sort:"match",view:"active"};
+const APPLY=[["easy","Direct: quick form or email"],["site","School's own website"],["portal","Portal (MyNewTerm, Eteach, council…)"]];
+const applyKey=j=>j.applyKind==="direct"?"easy":j.applyKind==="portal"?"portal":j.applyKind==="site"?"site":"";
+const S={jobs:[],status:{},apply:"",reach:"both",role:"",area:"",hours:"",q:"",sort:"match",view:"active"};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY_UI)||"{}"));S.q=""}catch(e){}
 try{S.status=JSON.parse(localStorage.getItem(KEY_ST)||"{}")}catch(e){}
 const $=id=>document.getElementById(id);
@@ -265,7 +270,7 @@ const days=d=>d?Math.round((new Date(d+"T00:00:00")-today)/864e5):null;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ico=n=>`<svg class="ico" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const st=id=>S.status[id]||"";
-const save=()=>{try{localStorage.setItem(KEY_UI,JSON.stringify({reach:S.reach,role:S.role,area:S.area,hours:S.hours,sort:S.sort,view:S.view}));localStorage.setItem(KEY_ST,JSON.stringify(S.status))}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY_UI,JSON.stringify({apply:S.apply,reach:S.reach,role:S.role,area:S.area,hours:S.hours,sort:S.sort,view:S.view}));localStorage.setItem(KEY_ST,JSON.stringify(S.status))}catch(e){}};
 const reachOK=(j,k)=>{const r=j.reach||[];return k==="both"?r.length>0:r.includes(k)};
 const isOpen=j=>{const d=days(j.deadline);return d===null||d>=0};
 function inView(j,view){const s=st(j.id);if(view==="active")return isOpen(j)&&s!=="hidden"&&s!=="applied";if(view==="applied")return s==="applied";return s===view&&isOpen(j)}
@@ -275,12 +280,13 @@ function matches(j,skip,view=S.view){
   if(skip!=="area"&&S.area&&j.area!==S.area)return false;
   if(skip!=="reach"&&S.reach&&!reachOK(j,S.reach))return false;
   if(skip!=="hours"&&S.hours&&j.hours!==S.hours)return false;
+  if(skip!=="apply"&&S.apply&&applyKey(j)!==S.apply)return false;
   if(S.q&&![j.title,j.org,j.location,j.note,j.role].join(" ").toLowerCase().includes(S.q))return false;
   return true;
 }
 function radios(el,key,opts,allLabel,colour){
   const box=$(el),legend=box.querySelector("legend").outerHTML;
-  const cnt=v=>S.jobs.filter(j=>matches(j,key)&&(!v||(key==="reach"?reachOK(j,v):j[key]===v))).length;
+  const cnt=v=>S.jobs.filter(j=>matches(j,key)&&(!v||(key==="reach"?reachOK(j,v):key==="apply"?applyKey(j)===v:j[key]===v))).length;
   box.innerHTML=legend+[["",allLabel],...opts].map(([v,n])=>{const c=cnt(v),on=S[key]===v;
     return `<label class="opt${on?" on":""}${!c&&!on?" zero":""}" style="${v&&colour?`--oc:${colour(v)}`:""}"><input type="radio" name="${key}" value="${esc(v)}" ${on?"checked":""}><span class="box"></span>${esc(n)}<span class="n">${c}</span></label>`}).join("");
 }
@@ -289,6 +295,7 @@ function render(){
   radios("fRole","role",ROLES.map(r=>[r[0],r[0]]),"Every kind",v=>`var(${RC[v]})`);
   radios("fArea","area",AREAS.map(a=>[a,a]),"All areas");
   radios("fHours","hours",HOURS.map(h=>[h[0],h[2]]),"Any hours");
+  radios("fApply","apply",APPLY,"Any way");
   $("sort").value=S.sort;
   document.querySelectorAll(".tab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.view===S.view)});
   const tc=v=>S.jobs.filter(j=>matches(j,null,v)).length;
@@ -298,12 +305,12 @@ function render(){
   $("cNew").textContent=live.filter(j=>(days(j.found)??-99)>=-3).length;
   $("cSoon").textContent=live.filter(j=>{const d=days(j.deadline);return d!==null&&d<=7}).length;
   $("cApplied").textContent=S.jobs.filter(j=>st(j.id)==="applied").length;
-  const nf=[S.reach,S.role,S.area,S.hours,S.q].filter(Boolean).length;
+  const nf=[S.apply,S.reach,S.role,S.area,S.hours,S.q].filter(Boolean).length;
   $("plCount").textContent=nf?`${nf} on`:"none on";
   let rows=S.jobs.filter(j=>matches(j));
   const dl=(a,b)=>(days(a.deadline)??9999)-(days(b.deadline)??9999);
   rows.sort(S.sort==="new"?(a,b)=>(b.found||"").localeCompare(a.found||"")||(b.posted||"").localeCompare(a.posted||""):S.sort==="deadline"?dl:(a,b)=>(b.score||0)-(a.score||0)||dl(a,b));
-  const bits=[S.role||"support jobs",S.area?"in "+S.area:"",S.reach?(S.reach==="both"?"you can reach without a car":S.reach==="Hull"?"reachable from Hull without a car":"reachable from Leeds without a car"):"",S.hours?"· "+(HOURS.find(h=>h[0]===S.hours)||[])[2]:"",S.q?`· matching “${esc(S.q)}”`:""].filter(Boolean).join(" ");
+  const bits=[S.role||"support jobs",S.area?"in "+S.area:"",S.reach?(S.reach==="both"?"you can reach without a car":S.reach==="Hull"?"reachable from Hull without a car":"reachable from Leeds without a car"):"",S.hours?"· "+(HOURS.find(h=>h[0]===S.hours)||[])[2]:"",S.apply?"· "+(APPLY.find(a=>a[0]===S.apply)||[])[1].toLowerCase():"",S.q?`· matching “${esc(S.q)}”`:""].filter(Boolean).join(" ");
   $("summary").innerHTML=S.jobs.length?`<b>${rows.length}</b> ${esc(bits)}${nf?` <button class="linkbtn" data-clear="1">Clear filters</button>`:""}`:"";
   $("list").innerHTML=rows.length?rows.map(row).join(""):empty();
 }
@@ -323,6 +330,7 @@ function row(j){
   const isNew=(days(j.found)??-99)>=-3;
   const h=HOURS.find(x=>x[0]===j.hours);
   const tags=[h?`<span class="tag ${h[1]}">${ico("clock")}${esc(h[2])}</span>`:"",
+    j.apply?`<span class="tag ${j.applyKind==="direct"?"ok":j.applyKind==="portal"?"warn":""}">${ico(j.applyKind==="portal"?"portal":"send")}${esc(j.apply.replace(/ \(([^)]*@[^)]*)\)/,""))}</span>`:"",
     (j.reach||[]).length?`<span class="tag ok">${ico("bus")}No car needed from ${esc(j.reach.join(" or "))}</span>`:"",
     ...(j.flags||[]).map(f=>/Driving/.test(f)?`<span class="tag bad">${ico("car")}Needs a car or licence</span>`:/Level 3/.test(f)?`<span class="tag warn">${ico("cert")}Asks for a Level 3</span>`:/Agency/.test(f)?`<span class="tag">${ico("agency")}Agency</span>`:`<span class="tag warn">${esc(f)}</span>`)].join("");
   const posted=j.posted?new Date(j.posted+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"}):"";
@@ -350,7 +358,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)r
   if(t.dataset.view){S.view=t.dataset.view;save();render();return}
   if(t.dataset.clear){clearAll();return}
   if(t.dataset.set){const id=t.dataset.id,n=st(id)===t.dataset.set?"":t.dataset.set;if(n)S.status[id]=n;else delete S.status[id];save();render()}});
-function clearAll(){Object.assign(S,{reach:"",role:"",area:"",hours:"",q:""});$("q").value="";save();render()}
+function clearAll(){Object.assign(S,{apply:"",reach:"",role:"",area:"",hours:"",q:""});$("q").value="";save();render()}
 $("q").addEventListener("input",e=>{S.q=e.target.value.toLowerCase().trim();render()});
 $("sort").addEventListener("change",e=>{S.sort=e.target.value;save();render()});
 $("reset").addEventListener("click",clearAll);

@@ -502,7 +502,7 @@ def apply_method(job):
         job["apply"], job["applyKind"] = "Check the advert", "check"
         return
     text = clean(page).lower()
-    if "own website" in text or "external website" in text:
+    if "own website" in text or "external website" in text or "view advert (opens in new tab)" in text:
         dest = _location(job["url"].rstrip("/") + "/apply")
         host = urllib.parse.urlparse(dest).netloc.lower()
         for key, name in PORTALS:
