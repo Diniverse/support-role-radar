@@ -1,7 +1,7 @@
 Source: tv
-  TV top-level keys: ['info', 'openapi', 'data', 'links', 'meta'] links: {'self': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'first': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'last': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=82', 'prev': None, 'next': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=2'} meta: {'totalPages': 82, 'count': 8171}
-  TV categories seen: {'teacher': 2180, 'teaching_assistant': 1937, 'other_support': 1082, 'administration_hr_data_and_finance': 775, 'catering_cleaning_and_site_management': 705, 'pastoral_health_and_welfare': 491, 'education_support': 178, 'headteacher': 154, 'other_leadership': 132, 'it_support': 82, 'deputy_headteacher': 79, 'assistant_headteacher': 75, 'higher_level_teaching_assistant': 74, 'head_of_department_or_curriculum': 60, 'sendco': 44, 'student_support_learning_and_progress': 41, 'leadership_and_management': 34, 'head_of_year_or_phase': 30, 'business_support_administration_and_corporate_services': 10, 'apprenticeships_and_commercial_services': 9, 'marketing_and_communications': 1}
-  Teaching Vacancies: 616 Yorkshire support roles from 83 pages
+  TV top-level keys: ['info', 'openapi', 'data', 'links', 'meta'] links: {'self': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'first': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=1', 'last': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=83', 'prev': None, 'next': 'https://teaching-vacancies.service.gov.uk/api/v1/jobs.json?page=2'} meta: {'totalPages': 83, 'count': 8289}
+  TV categories seen: {'teacher': 2180, 'teaching_assistant': 1936, 'other_support': 1089, 'administration_hr_data_and_finance': 811, 'catering_cleaning_and_site_management': 733, 'pastoral_health_and_welfare': 503, 'education_support': 208, 'headteacher': 147, 'other_leadership': 117, 'higher_level_teaching_assistant': 86, 'it_support': 84, 'deputy_headteacher': 71, 'assistant_headteacher': 71, 'head_of_department_or_curriculum': 66, 'student_support_learning_and_progress': 56, 'sendco': 44, 'leadership_and_management': 35, 'head_of_year_or_phase': 28, 'business_support_administration_and_corporate_services': 15, 'apprenticeships_and_commercial_services': 6, 'marketing_and_communications': 3}
+  Teaching Vacancies: 600 Yorkshire support roles from 84 pages
 Source: faj
   retry https://findajob.dwp.gov.uk/search?q=teaching+assistant&w=Hull&d=30&pp=50&sb=date&sd=down (HTTP Error 503: Service Unavailable)
   Find a Job 'teaching assistant' near Hull failed: HTTP Error 503: Service Unavailable
@@ -17,18 +17,18 @@ Source: reed
   Reed: skipped (no REED_API_KEY secret)
   apply unknown https://teaching-vacancies.service.gov.uk/jobs/eyfs-teaching-assistant-3-days: …eyfs teaching assistant – 3 days - great ouseburn primary school - teaching vacancies - gov.uk skip to main content cookies on teaching vacancies we’d like to set additional cookies to understand how you use this service and help us improve it. we a…
   apply unknown https://teaching-vacancies.service.gov.uk/jobs/hlta-or-band-4-health-work-practitioner-equivalent: …ose any cautions or convictions prior to interview. the amendments to the roa 1974 (exceptions order 1975, (amended 2013 and 2020)) provide that when applying for certain jobs and activities, certain spent convictions and cautions are ‘protected’, so do not need to be disclosed to employers, and if they are disclosed, employers cannot take them into account. guidance and criteria on the filtering …
-Apply checks: 10 pages read. Methods: {"School's own website": 114, 'Through MyNewTerm': 287, 'Through iTrent': 12, 'Through Eteach': 13, 'Quick form on Teaching Vacancies': 31, 'Through HireRoad': 1, 'Email an application form': 1, 'Through agency site': 2, 'Through Jobtrain': 4, 'Check the advert': 2}
+Apply checks: 8 pages read. Methods: {'Through MyNewTerm': 291, 'Quick form on Teaching Vacancies': 31, "School's own website": 115, 'Through Eteach': 13, 'Through iTrent': 12, 'Through HireRoad': 1, 'Through agency site': 2, 'Through Jobtrain': 4, 'Check the advert': 2, 'Email an application form': 1}
 
-Kept 467 jobs (8 new today). Raw per source: {'tv': 616, 'faj': 0, 'adzuna': 0, 'reed': 0}
-By role: {'Teaching assistant': 243, 'Cover supervisor': 28, 'Mentoring & pastoral': 67, 'SEND & SEMH': 81, 'Youth & community': 16, 'Exams & invigilation': 23, 'Tutoring': 6, 'Arts & media in education': 2, 'University & student roles': 1}
-By area: {'Hull & East Riding': 50, 'Leeds': 82, 'York & North Yorkshire': 64, 'West Yorkshire': 106, 'South Yorkshire': 125, 'Across the Humber': 40}
+Kept 472 jobs (6 new today). Raw per source: {'tv': 600, 'faj': 0, 'adzuna': 0, 'reed': 0}
+By role: {'Teaching assistant': 245, 'Cover supervisor': 29, 'Mentoring & pastoral': 68, 'SEND & SEMH': 82, 'Youth & community': 16, 'Exams & invigilation': 23, 'Tutoring': 6, 'Arts & media in education': 2, 'University & student roles': 1}
+By area: {'Hull & East Riding': 50, 'Leeds': 83, 'York & North Yorkshire': 63, 'West Yorkshire': 107, 'South Yorkshire': 127, 'Across the Humber': 42}
   [13] Advanced Teaching Assistant | Liberty Academy | Hull | Up to 20 hrs | closes 2027-01-03 | Teaching Vacancies
   [13] Learning Support Assistant (Part Time, Reduced Year) | Luminate Education Group | Leeds | Up to 20 hrs | closes 2027-01-03 | Teaching Vacancies
   [13] Achievement Support Assistant | East Park Primary School | Hull | Up to 20 hrs | closes 2027-01-04 | Teaching Vacancies
   [13] Lunchtime Support Assistant & walking bus assistant | Elements Primary School | Leeds | Up to 20 hrs | closes 2027-01-04 | Teaching Vacancies
-  [13] Teaching Assistant Level 1 (8150) | Estcourt Primary Academy | Hull | Part-time / flexible | closes 2027-01-04 | Teaching Vacancies
   [13] Teaching Assistant Level 3 - ELSA | Bricknell Primary School | Hull | Up to 20 hrs | closes 2027-01-10 | Teaching Vacancies
   [13] General Teaching Assistant with MSA | South Milford Primary School | Leeds | Up to 20 hrs | closes 2027-01-13 | Teaching Vacancies
+  [13] Cover Supervisor | The Ruth Gorse Academy | Leeds | Part-time / flexible | closes 2027-01-22 | Teaching Vacancies
   [13] General Teaching Assistants – 2 Vacancies | Hensall Community Primary School | Near Goole | Part-time / flexible | closes 2027-03-31 | Teaching Vacancies
   [12] Cover Supervisor | John Smeaton Academy | Leeds | Part-time / flexible | closes 2026-12-31 | Teaching Vacancies
   [12] Supervisory Assistant | Fountain Primary School | Leeds | Up to 20 hrs | closes 2026-12-31 | Teaching Vacancies
